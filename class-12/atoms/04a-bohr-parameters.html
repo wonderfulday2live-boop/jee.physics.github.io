@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bohr Parameters | Bohr Model</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./04-bohr-model.html" class="back-btn">
+<span>&larr;</span> Back to Bohr Model
+</a>
+</nav>
+<h1>Bohr Parameters</h1>
+<p class="subtitle">
+Bohr parameters and questions.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+Bohr postulated the quantization of angular momentum, and this indirectly quantized almost every parameter describing the electron's state of motion.
+</p>
+<p>
+We call these <strong>Bohr Parameters</strong>, and in this sub-topic we derive the relations for the main ones.
+</p>
+<p>
+Using Bohr's Postulate 1 and Postulate 2, several key parameters can be derived for a hydrogen-like Bohr atom.
+</p>
+<p>
+Bohr originally formulated the model for hydrogen, but the behaviour of any single-electron species can be described using the same framework.
+</p>
+<p>
+Single-electron species include \(\text{H}\) (\(Z = 1\)), \(\text{He}^+\) (\(Z = 2\)), \(\text{Li}^{2+}\) (\(Z = 3\)), etc. We derive the relations for a general atomic number \(Z\).
+</p>
+<p>
+Understanding how each parameter depends on \(Z\) and \(n\) (as well as constants like \(m\) and \(e\)) is essential, as many exam questions test these exact scalings.
+</p>
+</section>
+<section>
+<h2>Derivation</h2>
+<p>
+We combine the classical centripetal force equation with the quantum condition for angular momentum to find the orbital speed (\(v_n\)) of the \(n\)-th allowed orbit for a hydrogen-like atom (atomic number \(Z\), 1 electron). Simplifying the algebra this way is useful to learn in its own right.
+</p>
+<h3>Velocity (Speed) \(v_n\)</h3>
+<p>
+Bohr's first postulate gives:
+</p>
+\[
+\frac{mv^2}{r}=\frac{1}{4\pi\epsilon_0}\frac{Ze^2}{r^2} \implies mv^2r = \frac{1}{4\pi\epsilon_0}Ze^2
+\]
+<p>
+From Bohr's second postulate (angular momentum quantization), we have:
+</p>
+\[
+mvr=n\frac{h}{2\pi}
+\]
+<p>
+Comparing the LHS of both equations, the first has only an extra factor of \(v\). Dividing equation (1) by equation (2) eliminates \(r\) and leaves only \(v\):
+</p>
+\[
+\frac{mv^2r}{mvr}=\frac{Ze^2}{4\pi\epsilon_0\left(\frac{nh}{2\pi}\right)}
+\]
+<p>
+Simplifying, we get:
+</p>
+<div class="math-block">
+\[
+v_n = \frac{e^2}{2\epsilon_0 h} \cdot \frac{Z}{n}
+\]
+\[
+v_n = \frac{c}{137} \cdot \frac{Z}{n} \approx 2.18 \times 10^6 \frac{Z}{n} \text{ m/s}
+\]
+</div>
+<p>
+Thus,
+</p>
+\[
+\boxed{v_n\propto\frac{Z}{n}}
+\]
+<p>
+Let us pause to examine two important consequences of this result, since many exam questions are built around them.
+</p>
+<p>
+Firstly, orbital speed decreases in higher orbits: as the distance \(r\) increases, the available electrostatic centripetal force weakens, so a smaller speed is required to maintain the orbit.
+</p>
+<p>
+Secondly, the expression for speed is <strong>independent of the electron's mass \(m\)</strong>.
+</p>
+<div class="examplebox">
+<h3>Conceptual Trap: Hypothetical Electron</h3>
+<p>
+If the mass and charge of a hypothetical electron are both doubled, what happens to its Bohr orbital speed \(v_n\)?
+</p>
+<h3>Solution</h3>
+<p>
+Notice that only the <strong>electron's</strong> mass and charge change — the mass and charge of the proton (nucleus) remain unchanged, so this is simply a hypothetical non-neutral atom.
+</p>
+<p>
+Writing the electron's charge explicitly as \(q_e\) and the nuclear charge as \(Ze\):
+\[
+v_n = \frac{(Ze)q_e}{2\epsilon_0 nh}
+\]
+</p>
+<ul>
+<li>Doubling the electron's mass \(m\) has <strong>no effect</strong> on \(v_n\).</li>
+<li>Doubling only \(q_e\) doubles the numerator (many students mistakenly substitute \(2e\) into \(e^2\) and get \(4\times\)).</li>
+</ul>
+<p>
+Therefore, the Bohr speed <strong>doubles</strong>.
+</p>
+</div>
+<h3>Radius \(r_n\)</h3>
+<p>
+We substitute the expression obtained for \(v_n\) into the angular momentum condition in order to find \(r_n\):
+</p>
+\[
+mvr=n\frac{h}{2\pi} \implies r = \frac{nh}{2\pi mv}
+\]
+<p>
+Substituting \(\displaystyle v_n = \frac{e^2}{2\epsilon_0 h} \cdot \frac{Z}{n}\) (which contains only \(n\) and \(Z\) as variables):
+</p>
+\[
+r_n = \frac{nh}{2\pi m \left(\frac{e^2}{2\epsilon_0 h} \cdot \frac{Z}{n}\right)}
+\]
+<div class="math-block">
+\[
+r_n = \frac{\epsilon_0 h^2}{\pi m e^2} \cdot \frac{n^2}{Z}
+\]
+\[
+r_n = 0.529 \frac{n^2}{Z} \mathring{\text{A}}
+\]
+</div>
+<p>
+Thus,
+</p>
+\[
+\boxed{r_n\propto\frac{n^2}{Z}}
+\]
+<p>
+The second postulate already hinted at this scaling. Because angular momentum in any hydrogen-like species depends only on \(n\) — irrespective of whether it is \(\text{H}\), \(\text{He}^+\), or \(\text{Li}^{2+}\) — having \(v \propto \frac{Z}{n}\) forces \(r \propto \frac{n^2}{Z}\) so that \(L = mvr \propto n\).
+</p>
+</section>
+<section>
+<h2>Other Parameters</h2>
+<p>
+Quite often, questions on Bohr parameters other than \(v_n\) and \(r_n\) are asked with respect to their dependence on \(Z\) and \(n\).
+</p>
+<p>
+We discuss energy-related parameters separately, since they connect directly to Postulate 3 — the real motivation behind postulating quantization.
+</p>
+<p>
+This sub-topic is not critical to the main theoretical storyline, but it is very useful for solving exam questions quickly.
+</p>
+<h3>Time Period \(T_n\)</h3>
+<p>
+The time period \(T_n\) of revolution in the \(n\)-th orbit is given by:
+</p>
+\[
+T_n = \frac{2\pi r_n}{v_n}
+\]
+<p>
+Substituting the scalings \(\displaystyle r_n \propto \frac{n^2}{Z}\) and \(\displaystyle v_n \propto \frac{Z}{n}\):
+</p>
+\[
+T_n \propto \frac{n^2 / Z}{Z / n} = \frac{n^3}{Z^2}
+\]
+<p>
+Thus,
+</p>
+\[
+\boxed{T_n \propto \frac{n^3}{Z^2}}
+\]
+<h3>Frequency \(f_n\)</h3>
+<p>
+The orbital frequency \(f_n\) (number of revolutions per second) in the \(n\)-th orbit is given by:
+</p>
+\[
+f_n = \frac{1}{T_n}
+\]
+<p>
+Using \(\displaystyle T_n \propto \frac{n^3}{Z^2}\):
+</p>
+\[
+\boxed{f_n \propto \frac{Z^2}{n^3}}
+\]
+<p>
+(Angular frequency \(\omega_n = 2\pi f_n\) follows the same scaling: \(\omega_n \propto \frac{Z^2}{n^3}\).)
+</p>
+<h3>Current \(i_n\)</h3>
+<p>
+A revolving electron behaves like a circular current loop. The equivalent current \(i_n\) in the \(n\)-th orbit is given by:
+</p>
+\[
+i_n = \frac{q}{T_n} = e f_n
+\]
+<p>
+Since \(e\) is a constant and \(\displaystyle f_n \propto \frac{Z^2}{n^3}\):
+</p>
+\[
+\boxed{i_n \propto \frac{Z^2}{n^3}}
+\]
+<h3>Magnetic Field \(B_n\)</h3>
+<p>
+The magnetic field \(B_n\) at the centre (nucleus) due to the equivalent circular current loop is given by:
+</p>
+\[
+B_n = \frac{\mu_0 i_n}{2 r_n}
+\]
+<p>
+Substituting the scalings \(\displaystyle i_n \propto \frac{Z^2}{n^3}\) and \(\displaystyle r_n \propto \frac{n^2}{Z}\):
+</p>
+\[
+B_n \propto \frac{Z^2 / n^3}{n^2 / Z} = \frac{Z^3}{n^5}
+\]
+<p>
+Thus,
+</p>
+\[
+\boxed{B_n \propto \frac{Z^3}{n^5}}
+\]
+<h3>Magnetic Moment \(M_n\)</h3>
+<p>
+The magnetic moment \(M_n\) of the equivalent circular current loop is given by:
+</p>
+\[
+M_n = i_n A_n = i_n (\pi r_n^2)
+\]
+<p>
+Substituting the scalings \(\displaystyle i_n \propto \frac{Z^2}{n^3}\) and \(\displaystyle r_n \propto \frac{n^2}{Z}\):
+</p>
+\[
+M_n \propto \frac{Z^2}{n^3} \cdot \left(\frac{n^2}{Z}\right)^2 = \frac{Z^2}{n^3} \cdot \frac{n^4}{Z^2} = n
+\]
+<p>
+More directly, using \(\displaystyle i_n = \frac{e v_n}{2\pi r_n}\) gives:
+</p>
+\[
+M_n = \left(\frac{e v_n}{2\pi r_n}\right)(\pi r_n^2) = \frac{e v_n r_n}{2} = \frac{e}{2m}(mv_n r_n) = \frac{e}{2m}L_n
+\]
+<p>
+Substituting Bohr's second postulate \(\displaystyle L_n = n\frac{h}{2\pi}\):
+</p>
+<div class="math-block">
+\[
+M_n = n\left(\frac{eh}{4\pi m}\right) = n\,\mu_B
+\]
+</div>
+<p>
+where \(\displaystyle \mu_B = \frac{eh}{4\pi m} \approx 9.27 \times 10^{-24} \text{ J/T (or A}\cdot\text{m}^2\text{)}\) is called the <strong>Bohr magneton</strong> (the magnetic moment in the ground state \(n = 1\)).
+</p>
+<p>
+Thus, \(M_n\) is independent of \(Z\):
+</p>
+\[
+\boxed{M_n \propto n}
+\]
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Common Features | Bohr Mechanism</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./05-bohr-mechanism.html" class="back-btn">
+<span>&larr;</span> Back to Bohr Mechanism
+</a>
+</nav>
+<h1>Common Features</h1>
+<p class="subtitle">
+A few common ideas around the Bohr mechanism.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+In this section, we bring together a few standalone ideas related to the Bohr mechanism.
+</p>
+<p>
+First, whenever we say <strong>Bohr mechanism</strong>, we mean the internal transitions (jumps) that an electron makes during excitation and de-excitation, corresponding to the energy exchanges of the atom.
+</p>
+<p>
+Specifically, we cover three topics here:
+</p>
+<ul class="model-box">
+<li>Non-photon (non-radiative) ways of exciting atoms (such as collisions), and why <strong>photon excitation is a 1-to-1 interaction</strong>.</li>
+<li>Why the Bohr mechanism is a physical reality and not just a mathematical construct, using the <strong>Franck–Hertz experiment</strong>.</li>
+<li>The <strong>cascade formulas</strong> for counting possible de-excitation pathways and spectral lines.</li>
+</ul>
+</section>
+<section>
+<h2>Non-Photon Excitation</h2>
+<p>
+It is not necessary that excitation in an atom occurs through the absorption of a photon alone.
+</p>
+<p>
+There are other ways to excite an atom, and the most common non-photon way is through collisions with energetic particles, such as thermally energetic particles or electrons accelerated by an electric field.
+</p>
+<div class="insightbox">
+Similarly, an excited atom can be de-excited through non-photon interaction.<br>
+In an appropriate medium, an excited atom can also undergo non-radiative de-excitation through collisions, a process known as <strong>collisional quenching</strong>.
+</div>
+<p>
+In all such interactions, we use conservation of momentum and conservation of energy to determine the outcome.
+</p>
+<p>
+However, non-radiative excitation is not locked into a 1-to-1 energy correspondence.
+</p>
+<p>
+Consider firing an \(11.0\text{ eV}\) electron at a ground-state hydrogen atom (\(n = 1 \to 2\) requires \(10.2\text{ eV}\)).
+</p>
+<p>
+The collision excites the atom to \(n = 2\), and the scattered electron leaves with approximately \(0.8\text{ eV}\) left over.
+</p>
+<p>
+By contrast, an \(11.0\text{ eV}\) photon cannot partially transfer \(10.2\text{ eV}\) to the atom while retaining the remaining \(0.8\text{ eV}\).
+</p>
+<p>
+In a single-photon absorption process, the entire photon energy is transferred.
+</p>
+<p>
+Since \(11.0\text{ eV}\) does not match an allowed transition from the ground state of hydrogen, a single photon of \(11.0\text{ eV}\) cannot excite the atom through such an absorption process.
+</p>
+<p>
+Thus, photon-based interactions are locked into a 1-to-1 energy correspondence because both light and atomic structure are quantized.
+</p>
+</section>
+<section>
+<h2>Proof Beyond Light: Franck–Hertz (1914)</h2>
+<p>
+The Bohr mechanism works mathematically, but does that mean discretization actually exists in the physical world? This was verified experimentally.
+</p>
+<p>
+The Franck–Hertz experiment provided direct evidence of quantized atomic excitation by probing <strong>mercury vapour</strong> mechanically using accelerated electrons.
+</p>
+<p>
+The essential idea is simple: instead of supplying energy through photons, we supply energy through collisions with electrons and observe how the atoms respond.
+</p>
+<ul class="model-box">
+<li><strong>Below \(4.9\text{ eV}\):</strong> Electrons do not have sufficient kinetic energy to excite mercury atoms through the relevant electronic transition. Collisions are predominantly elastic, and no characteristic \(4.9\text{ eV}\) excitation takes place.</li>
+<li><strong>At or above \(4.9\text{ eV}\):</strong> Electrons can transfer approximately \(4.9\text{ eV}\) to mercury atoms through inelastic collisions. The mercury atoms get excited to the same first excited state. They subsequently emit ultraviolet radiation of wavelength approximately \(254\text{ nm}\), corresponding to an energy of about \(4.9\text{ eV}\).</li>
+</ul>
+<p>
+There are two advantages to bombarding with electrons: first, we use a non-radiative mechanism; second, we can track the kinetic energy losses of the electrons directly using a collector current and a small retarding potential.
+</p>
+<p>
+The experiment revealed repeated decreases in the measured collector current at accelerating voltages corresponding approximately to \(4.9\text{ V}\), \(9.8\text{ V}\), \(14.7\text{ V}\), and so on — and it is these dips that provided the verification.
+</p>
+<p>
+Near \(4.9\text{ V}\), electrons acquire sufficient energy to excite mercury atoms. During an inelastic collision, they transfer approximately \(4.9\text{ eV}\) to a mercury atom and lose the same amount of kinetic energy.
+</p>
+<p>
+Many electrons consequently fail to overcome the retarding potential, producing a decrease in collector current. This means that the tube current increases from \(0\text{ V}\) to roughly \(4.5\text{ V}\) and then starts decreasing as the voltage rises further, reaching a minimum near \(4.9\text{ V}\).
+</p>
+<p>
+As the accelerating voltage increases further, electrons retain more kinetic energy even after an excitation collision, and the tube current starts recovering.
+</p>
+<p>
+Something interesting happens near \(9.8\text{ V}\). After an electron has excited one mercury atom and lost \(4.9\text{ eV}\), it can regain kinetic energy from the accelerating electric field.
+</p>
+<p>
+It can then collide with another mercury atom and transfer another \(4.9\text{ eV}\) to it. Both mercury atoms are excited to the <strong>same first excited state</strong>.
+</p>
+<p>
+After these two successive excitation collisions, the electron has lost approximately \(9.8\text{ eV}\) in total.
+</p>
+<p>
+When the last collision occurs sufficiently close to the collector, the electron does not retain enough kinetic energy to overcome the retarding potential.
+</p>
+<p>
+Consequently, the collector current decreases again.
+</p>
+<p>
+The same pattern repeats at approximately \(14.7\text{ V}\), \(19.6\text{ V}\), and so on, as electrons undergo additional successive excitation collisions.
+</p>
+<p>
+Thus, the repeated dips and recoveries in collector current reveal something much more specific than a mere transfer of energy: mercury atoms absorb energy in definite amounts of approximately \(4.9\text{ eV}\), rather than arbitrary amounts.
+</p>
+<p>
+These observations demonstrate that even in a multi-electron atom such as mercury, energy is transferred through specific discrete excitation amounts.
+</p>
+<p>
+Thus, quantized atomic energy levels are not merely a mathematical feature of the hydrogen-like Bohr model.
+</p>
+<p>
+They represent a much more general physical property of atomic systems.
+</p>
+</section>
+<section>
+<h2>Cascade Formulas</h2>
+<p>
+During de-excitation from a higher orbit \(n_2\) to a lower orbit \(n_1\), an electron can take multiple step-down pathways (cascades) and emit different photons.
+</p>
+<p>
+Let \(N\) be the total number of orbits involved in the transition (including both endpoints):
+</p>
+\[
+N = n_2 - n_1 + 1
+\]
+<ul class="model-box">
+<li><strong>Number of ways (pathways) to de-excite:</strong> \(2^{N-2}\)</li>
+<li><strong>Number of different spectral lines (distinct photon energies):</strong> \({}^{N}C_2 = \dfrac{N(N-1)}{2}\)</li>
+</ul>
+<div class="insightbox">
+<strong>Why these formulas work:</strong><br>
+Between the starting orbit \(n_2\) and the ending orbit \(n_1\), there are \(N - 2\) intermediate orbits. Each intermediate orbit can either be <em>visited</em> or <em>skipped</em>, giving \(2^{N-2}\) possible pathways for a single electron.<br>
+For distinct spectral lines (assuming a large sample of atoms so all possible jumps occur), every transition simply picks a unique pair of orbits (upper and lower) out of \(N\), giving \({}^{N}C_2 = \frac{N(N-1)}{2}\) distinct photon energies.
+</div>
+<h3>Example Walkthrough: \(n = 5 \to n = 1\)</h3>
+<p>
+The orbits involved are \(4, 3, 2, 1\), so \(N = 4\).
+</p>
+<ul>
+<li><strong>Number of ways to de-excite:</strong> \(2^{4-2} = 2^2 = 4\). The four pathways are:
+<br>\(4 \to 1\)
+<br>\(4 \to 2 \to 1\)
+<br>\(4 \to 3 \to 1\)
+<br>\(4 \to 3 \to 2 \to 1\)
+</li>
+<li><strong>Number of different spectral lines:</strong> \(\dfrac{4 \times 3}{2} = 6\).</li>
+</ul>
+<div class="examplebox">
+<h3>Example:</h3>
+<p>
+An electron de-excites from the \(4^{\text{th}}\) excited state to the \(1^{\text{st}}\) excited state. Find:<br>
+(a) Number of different spectral lines emitted.<br>
+(b) Number of ways to de-excite.
+</p>
+<h3>Solution:</h3>
+<p>
+First, convert excited states into principal quantum numbers:
+\[
+n_2 = 4 + 1 = 5
+\]
+\[
+n_1 = 1 + 1 = 2
+\]
+The orbits involved are \(5, 4, 3, 2\), so:
+\[
+N = n_2 - n_1 + 1 = 5 - 2 + 1 = 4
+\]
+(a) Number of spectral lines:
+\[
+\frac{N(N-1)}{2} = \frac{4 \times 3}{2} = 6
+\]
+(b) Number of ways to de-excite:
+\[
+2^{N-2} = 2^{4-2} = 4
+\]
+</p>
+</div>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>

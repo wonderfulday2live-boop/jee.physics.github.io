@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mathematical Tools | Algebra </title>
+<title>Algebra | Mathematical Tools</title>
 <link rel="stylesheet" href="./assets/css/style.css">
 <script src="./assets/js/math.js"></script>
 </head>
@@ -16,176 +16,424 @@
 </nav>
 <h1>Algebra</h1>
 <p class="subtitle">
-Arithmetic with variables.
+Algebra introduces variables that allow us to work beyond specific numbers.
 </p>
 <section>
-<h2>Algebra vs Arithmetic</h2>
+<h2>Concept</h2>
 <p>
-Before discussing math tools, we must clearly understand the difference between arithmetic and algebra — because this distinction is not just technical, it is philosophical.
+To be good at physics, the minimum mathematical ability required is to be good at solving equations.
 </p>
 <p>
-Arithmetic deals with <strong>specific numbers</strong> and their operations — addition, subtraction, multiplication, division. Every arithmetic statement produces a definite numerical result.
+Like the classic school problem: "I have some money in my pocket. If I add Rs. 10 more, I'll have Rs. 30 in total. How much do I have in my pocket?"
 </p>
 <p>
-Algebra, on the other hand, introduces <strong>symbols</strong> (variables) into arithmetic. These symbols do not represent one fixed number — they represent <strong>a whole class of possible values</strong>.
+You should immediately translate this as:
+</p>
+\[
+x + 10 = 30 \implies x = 20
+\]
+<p>
+This is the minimum requirement — and this sort of thing in maths is called algebra.
 </p>
 <p>
-So algebra is not just "arithmetic with letters" — it is arithmetic that has been <strong>lifted from the specific to the general</strong>.
+To be good at algebra, you already need to be comfortable with arithmetic and know the general algebraic rules for real numbers — including their edge cases.
 </p>
 <p>
-Arithmetic answers the question: <strong>"What is the value?"</strong>
+For example, solving for \(x\) in:
 </p>
+\[
+x + \frac{1}{x - 2} = 2 + \frac{1}{x - 2}
+\]
 <p>
-Algebra answers a deeper question: <strong>"What is the structure of the relationship?"</strong>
+has <strong>no solution</strong>, because cancelling \(\frac{1}{x - 2}\) gives \(x = 2\), which makes the denominator zero (undefined).
 </p>
 </section>
 <section>
-<h2>The Power of Generalization</h2>
+<h2>Arithmetic to Algebra</h2>
 <p>
-In arithmetic, you might calculate:
-\(5 + 5 + 5 = 15\).
+In arithmetic, we calculate using specific numbers and operations. For example:
+</p>
+\[
+5 + 5 + 5 = 15
+\]
+<p>
+In algebra, we introduce variables to represent numbers and generalise this pattern:
+</p>
+\[
+x + x + x = 3x
+\]
+<p>
+Here, \(x\) can stand for any admissible number, and \(3x\) represents the result of adding that number to itself three times. Instead of repeating a separate calculation for every case, we get a single symbolic rule that holds across all of them.
+</p>
+<div class="insightbox">
+<strong>Why this matters in physics</strong>
+<p>
+With arithmetic alone, you can calculate the speed of one particular car from its distance and time. In physics, however, we want results that apply across many physical situations — not just one case.
 </p>
 <p>
-In algebra, we generalize this as: \(x + x + x = 3x\).
-</p>
-<p>
-This looks simple, but something profound has happened: we have moved from a <strong>single computation</strong> to a <strong>rule that works for infinitely many cases</strong>.
-</p>
-<p>
-For a physics student, this is the difference between calculating the speed of <strong>one</strong> specific car and deriving a <strong>formula</strong> that works for every moving object in the universe.
-</p>
-<p>
-This is why algebra is the language of physics — because nature does not operate on specific numbers, it operates on <strong>relationships</strong>.
-</p>
-<h3>Constants vs. Variables</h3>
-<ul class="model-box">
-<li>
-<strong>Constants:</strong> Fixed values that do not change within a given context. They often represent universal properties (like \(\pi\)) or fixed conditions (like \(g \approx 9.8 \, m/s^2\) near Earth).
-</li>
-<li>
-<strong>Variables:</strong> Symbols (usually \(x, y, t\)) representing quantities that can change. They encode <strong>freedom</strong> — allowing the same equation to describe many different physical situations.
-</li>
-</ul>
-<p>
-A key mental shift: a variable is not "unknown" — it is <strong>allowed to vary</strong>. Only in equations do variables sometimes become unknowns to be solved.
-</p>
-</section>
-<section>
-<h2>Algebraic Expressions &amp; Equations</h2>
-<div class="concept-box">
-<p>
-An <strong>expression</strong> is a mathematical "phrase" without an equals sign (e.g., \(2x + 5\)). It represents a <strong>quantity</strong>, but does not assert anything.
-</p>
-<p>
-An <strong>equation</strong> is a mathematical "sentence" stating that two expressions are equal (e.g., \(2x + 5 = 15\)). It represents a <strong>condition</strong> or <strong>constraint</strong>.
+Algebra lets us represent physical quantities symbolically and manipulate relationships before plugging in any numbers.
 </p>
 </div>
+</section>
+<section>
+<h2>Constants and Variables</h2>
 <p>
-This distinction is crucial in physics:
+Algebra relies on two fundamental types of symbols:
 </p>
-<ul>
-<li>Expressions describe <strong>quantities</strong> (energy, force, velocity).</li>
-<li>Equations describe <strong>laws</strong> (Newton’s laws, conservation principles).</li>
+<ul class="model-box">
+<li><strong>Constants:</strong> Fixed values that do not change within a given context. They often represent universal numbers (like \(\pi\)) or fixed conditions (like \(g \approx 9.8\,\text{m/s}^2\) near Earth).</li>
+<li><strong>Variables:</strong> Symbols (usually \(x, y, t\)) representing quantities that can change. They encode <strong>freedom</strong> — allowing the same relation to describe many different situations.</li>
 </ul>
 <p>
-In Physics, equations are our primary tools for modeling reality — they are not just calculations, they are <strong>statements about how the universe behaves</strong>.
+A key mental shift is that a variable is <strong>not</strong> always an unknown to be solved for. A variable simply represents a quantity that is allowed to vary. Depending on the context, the same symbol can:
+</p>
+<ul>
+<li>Stand for an arbitrary value in a general algebraic rule.</li>
+<li>Represent a quantity allowed to vary across situations.</li>
+<li>Become an <strong>unknown</strong> when an equation imposes a condition that pins down its value.</li>
+</ul>
+</section>
+<section>
+<h2>Expressions and Equations</h2>
+<p>
+An <strong>expression</strong> is a general mathematical combination of numbers, variables and operations.
+</p>
+<p>
+It represents a quantity, but does not make any assertion about its value.
+</p>
+<p>
+For example:
+</p>
+\[
+2x+5
+\]
+<p>
+This expression represents a quantity whose value depends on \(x\). When \(x=3\), its value would be 11.
+</p>
+<p>
+An <strong>equation</strong>, on the other hand, states that two expressions are mathematically equal. It imposes a condition or constraint.
+</p>
+\[
+2x+5=15
+\]
+<p>
+This equation imposes a condition on \(x\), which can be solved to obtain \(x=5\).
+</p>
+<p>
+In physics, we frequently encounter both expressions and equations.
+</p>
+<p>
+For example, the expression:
+</p>
+\[
+\frac{1}{2}mv^2
+\]
+<p>
+represents the kinetic energy calculated using mass and speed. When we write:
+</p>
+\[
+K=\frac{1}{2}mv^2
+\]
+<p>
+we are expressing the relationship used to calculate kinetic energy.
+</p>
+<p>
+Similarly, Newton's second law:
+</p>
+\[
+\vec F_{\text{net}}=m\vec a
+\]
+<p>
+expresses a physical law, while geometrical constraints can also be written as equations:
+</p>
+\[
+x^2+y^2=R^2
+\]
+<p>
+Thus, equations in physics can represent definitions or physical laws or constraints imposed by a system etc.
 </p>
 </section>
 <section>
 <h2>Theory of Equations</h2>
 <p>
-In arithmetic, we compute answers.
+An equation is a mathematical statement whose validity depends on the values assigned to its variables.
 </p>
 <p>
-In algebra, we determine the <strong>value(s) of variables</strong> that make a statement true. These values are called <strong>roots</strong> or <strong>solutions</strong>.
+Solving an equation means finding the values that make the statement true. These values are called its <strong>roots</strong> or <strong>solutions</strong>.
 </p>
 <p>
-So solving an equation is not calculation — it is <strong>finding conditions under which a relationship holds</strong>.
+For example:
 </p>
-<div class="concept-box">
+\[
+x^2-5x+6=0
+\]
+<p>
+Factorising:
+</p>
+\[
+(x-2)(x-3)=0
+\]
+<p>
+Therefore, the equation has two roots:
+</p>
+\[
+x=2 \qquad x=3
+\]
+<p>
+But algebra is not about just finding roots.
+</p>
+<p>
+There is more study on how many roots an equation has, what properties they possess and how they are related to the coefficients of the equation.
+</p>
+<p>
+This broader study is called the <strong>theory of equations</strong>.
+</p>
 <h3>Degree of an Equation</h3>
 <p>
-The highest power of the variable determines the <strong>degree</strong>.
+For a polynomial equation in one variable, its <strong>degree</strong> is the highest power of the variable with a non-zero coefficient, after bringing all terms to one side and simplifying.
 </p>
 <p>
-In physics, the degree is not just mathematical — it reflects the <strong>nature of change</strong> in the system.
+For example:
 </p>
-<ul>
-<li>
-<strong>Linear (\(ax + b = 0\)):</strong> Degree 1. Represents <strong>constant rate of change</strong>. Example: uniform motion \(v = u + at\).
-</li>
-<li>
-<strong>Quadratic (\(ax^2 + bx + c = 0\)):</strong> Degree 2. Represents <strong>changing rate of change</strong> (acceleration). Example: \(s = ut + \frac{1}{2}at^2\).
-</li>
+\[
+3x-6=0
+\]
+<p>
+This is a polynomial equation of degree 1, commonly called a linear equation.
+</p>
+<p>
+Similarly:
+</p>
+\[
+x^2-5x+6=0
+\]
+<p>
+is of degree 2, called a quadratic equation. And:
+</p>
+\[
+x^3-6x^2+11x-6=0
+\]
+<p>
+is of degree 3, called a cubic equation.
+</p>
+<p>
+In general, polynomial equations are classified according to their degree:
+</p>
+<ul class="model-box">
+<li><strong>Degree 1:</strong> Linear equations.</li>
+<li><strong>Degree 2:</strong> Quadratic equations.</li>
+<li><strong>Degree 3:</strong> Cubic equations.</li>
+<li><strong>Degree 4:</strong> Quartic equations.</li>
 </ul>
+<h3>Degree and Its Applications in Physics</h3>
+<p>
+Polynomial equations frequently arise when we describe physical quantities mathematically. The degree of the equation can determine the number and nature of its mathematical roots.
+</p>
+<p>
+Consider the equation for velocity under constant acceleration:
+</p>
+\[
+v=u+at
+\]
+<p>
+Suppose we know that an object has initial velocity \(u=5\,\text{m/s}\), acceleration \(a=2\,\text{m/s}^2\), and we want to find the time at which its velocity becomes \(13\,\text{m/s}\).
+</p>
+<p>
+Substituting the known values:
+</p>
+\[
+13=5+2t
+\]
+\[
+2t-8=0
+\]
+<p>
+This is a linear equation in \(t\), giving:
+</p>
+\[
+t=4\,\text{s}
+\]
+<p>
+Now consider vertical motion under gravity. The vertical position of an object projected upwards with an initial velocity of \(20\,\text{m/s}\) is:
+</p>
+\[
+y=20t-5t^2
+\]
+<p>
+Here, we have assumed \(g=10\,\text{m/s}^2\), with the launch point taken as the origin and air resistance neglected.
+</p>
+<p>
+Suppose we want to determine when the object reaches a height of \(15\,\text{m}\).
+</p>
+<p>
+Substituting \(y=15\):
+</p>
+\[
+15=20t-5t^2
+\]
+<p>
+Rearranging:
+</p>
+\[
+5t^2-20t+15=0
+\]
+<p>
+Dividing by 5 and factorising:
+</p>
+\[
+t^2-4t+3=0
+\]
+\[
+(t-1)(t-3)=0
+\]
+<p>
+Therefore:
+</p>
+\[
+t=1\,\text{s},\qquad t=3\,\text{s}
+\]
+<p>
+Notice that this quadratic equation gives two different times. The object reaches the same height twice: once while moving upwards and again while coming down.
+</p>
+<p>
+Thus, the roots of an equation can correspond to different physical events. We must interpret each mathematical solution in the context of the physical situation.
+</p>
+<div class="insightbox">
+The degree of a polynomial equation is a mathematical property.<br>
+In physical applications, it helps determine the possible number of roots, but the physical meaning of those roots depends on the model and the conditions of the problem.
 </div>
+<h3>Fundamental Theorem of Algebra</h3>
 <p>
-The <strong>Fundamental Theorem of Algebra</strong> tells us that a polynomial of degree \(n\) has exactly \(n\) roots (counting multiplicity and complex roots).
+One of the most important results in the theory of equations is the <strong>Fundamental Theorem of Algebra</strong>.
 </p>
 <p>
-In physics, this often translates into <strong>multiple possible events</strong>.
+It states that every non-constant polynomial equation of degree \(n\) has exactly \(n\) complex roots, when repeated roots are counted according to their multiplicity.
 </p>
 <p>
-For example, a quadratic equation in time may give two values:
+For example, consider:
 </p>
-<ul>
-<li>One corresponding to when an object reaches a certain point on the way up</li>
-<li>Another when it reaches the same point on the way down</li>
-</ul>
+\[
+x^2-4x+4=0
+\]
+\[
+(x-2)^2=0
+\]
 <p>
-So multiple roots are not "extra solutions" — they represent <strong>different physical possibilities consistent with the same law</strong>.
+The equation has the root \(x=2\), repeated twice. Thus, it has two roots when multiplicity is counted, even though both roots have the same numerical value.
+</p>
+<p>
+Consider another quadratic equation:
+</p>
+\[
+x^2+1=0
+\]
+<p>
+Its roots are:
+</p>
+\[
+x=+i,\qquad x=-i
+\]
+<p>
+These are complex roots, not real numbers.
+</p>
+<p>
+The theorem tells us that a polynomial equation of degree \(n\) always has \(n\) roots when we allow complex numbers and count multiplicity. However, the number of distinct real roots can be smaller.
+</p>
+<p>
+In physics, we generally work with real-valued physical quantities such as mass, position, time and velocity. Therefore, when solving physical problems, we must examine which mathematical roots are physically meaningful and satisfy the conditions of the model.
 </p>
 </section>
 <section>
-<h2>System of Equations</h2>
+<h2>Systems of Equations</h2>
 <p>
-Often, a single generalization is not enough, because multiple variables interact simultaneously. This leads to a <strong>system of equations</strong> (simultaneous equations).
+Sometimes, a physical problem involves several unknown quantities that are interconnected. A single equation may not be sufficient to determine all of them.
 </p>
-<div class="model-box">
 <p>
-<strong>The Constraint Rule:</strong>  To solve for \(n\) unknown variables, you need at least \(n\) <strong>independent</strong> equations.
+In such situations, we use a <strong>system of equations</strong>, also called simultaneous equations. Each equation provides a condition, and the solution must satisfy all the equations together.
 </p>
-</div>
 <p>
-The word <strong>independent</strong> is critical — repeating the same information in different forms does not help. Each equation must add a new constraint.
+Consider a simple mathematical example:
 </p>
-<h3>Why this matters for Exams:</h3>
+\[
+x+y=10
+\]
+\[
+x-y=2
+\]
 <p>
-Consider two blocks connected by a string (pulley system). You have two unknowns:
+Adding the two equations eliminates \(y\):
+</p>
+\[
+2x=12\implies x=6
+\]
+<p>
+Substituting this value into the first equation:
+</p>
+\[
+6+y=10\implies y=4
+\]
+<p>
+Thus, the simultaneous solution is:
+</p>
+\[
+x=6 \qquad y=4
+\]
+<p>
+To determine \(n\) independent unknowns uniquely, we generally need \(n\) independent equations. However, the equations must also be mutually consistent. Merely having the same number of equations and unknowns does not guarantee a unique solution.
+</p>
+<h3>A Physics Example: Two Connected Blocks</h3>
+<p>
+Consider two blocks of masses \(m_1\) and \(m_2\), connected by a light, inextensible string passing over an ideal pulley. Assume \(m_1>m_2\), so that the first block moves downwards and the second moves upwards.
+</p>
+<p>
+There are two unknowns in this problem:
 </p>
 <ul>
-<li>Tension (\(T\))</li>
-<li>Acceleration (\(a\))</li>
+<li>The tension \(T\) in the string.</li>
+<li>The magnitude of acceleration \(a\) of the blocks.</li>
 </ul>
 <p>
-Arithmetic fails here because there is no single number to compute — there are <strong>interdependent quantities</strong>.
+Applying Newton's second law separately to the two blocks gives:
 </p>
 <p>
-So we build a system:
+<strong>For Block 1:</strong>
 </p>
-<ol>
-<li>For Block 1: \(m_1g - T = m_1a\)</li>
-<li>For Block 2: \(T - m_2g = m_2a\)</li>
-</ol>
+\[
+m_1g-T=m_1a
+\]
 <p>
-Now something powerful happens: we use algebra to <strong>eliminate variables</strong>.
+<strong>For Block 2:</strong>
 </p>
+\[
+T-m_2g=m_2a
+\]
 <p>
-Elimination is not just a trick — it is a way of isolating one relationship from a network of constraints.
-</p>
-<p>
-This is the real role of algebra in physics:
-</p>
-<p>
-<strong>It translates physical laws into solvable structures and extracts numerical predictions from them.</strong>
+Notice that both equations contain the same two unknowns, \(T\) and \(a\). We need to use them simultaneously.
 </p>
 <p>
-Algebra is therefore the bridge between:
+Adding the two equations eliminates the tension:
 </p>
-<ul>
-<li><strong>Physical Laws</strong> (conceptual understanding)</li>
-<li><strong>Numerical Results</strong> (measurable outcomes)</li>
-</ul>
+\[
+m_1g-m_2g=m_1a+m_2a
+\]
+\[
+(m_1-m_2)g=(m_1+m_2)a
+\]
+<p>
+Therefore, the acceleration is:
+</p>
+\[
+\boxed{a=\frac{m_1-m_2}{m_1+m_2}g}
+\]
+<p>
+Substituting this result into either original equation gives the tension:
+</p>
+\[
+\boxed{T=\frac{2m_1m_2}{m_1+m_2}g}
+\]
+<p>
+We have now obtained general algebraic expressions for the acceleration and tension, rather than calculating their values for just one particular pair of masses.
+</p>
 </section>
 <footer>
 <hr>

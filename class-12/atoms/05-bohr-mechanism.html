@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bohr Mechanism | Atoms</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./index.html" class="back-btn">
+<span>&larr;</span> Back to Atoms
+</a>
+</nav>
+<h1>Bohr Mechanism</h1>
+<p class="subtitle">
+The mechanism of energy interaction of atoms.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+When we say that the Bohr model applies only to hydrogen-like (single-electron) species, that limitation is purely <strong>mathematical</strong>.
+</p>
+<p>
+It simply means that the formula for the energy states of an atom — \(E_n = -13.6\frac{Z^2}{n^2}\text{ eV}\) — holds only for single-electron species.
+</p>
+<p>
+This formula breaks down as soon as there is more than one electron in the atom (or species), because electron–electron repulsion makes the expression for potential energy (\(PE\)) significantly different.
+</p>
+<p>
+However, the underlying <strong>mechanism</strong> — that discrete internal energy levels exist within an atom or molecule — is <strong>universal</strong> and applies to all species structurally built from a central nucleus surrounded by electrons.
+</p>
+<p>
+Transitions between these discrete internal energy levels are observed through the emission or absorption of energy (depending on whether energy is released or supplied).
+</p>
+<p>
+It is essentially the mechanism that characterises energy interactions at the atomic level.
+</p>
+</section>
+<section>
+<h2>Mechanism</h2>
+<p>
+To understand the mechanism in detail, consider an isolated hydrogen atom in its ground state (\(n = 1\)).
+</p>
+<p>
+Its energy is given by:
+</p>
+\[
+E_1 = -13.6\frac{Z^2}{n^2}\text{ eV} = -13.6\text{ eV}
+\]
+<p>
+If the electron jumps to the next allowed state (\(n = 2\)), its energy becomes:
+</p>
+\[
+E_2 = \frac{-13.6}{2^2}\text{ eV} = -3.4\text{ eV}
+\]
+<p>
+So, for the \(n = 1 \to 2\) transition, the atom will absorb a photon only if its energy is <strong>exactly</strong> \(10.2\text{ eV}\) (\(E_2 - E_1 = -3.4 - (-13.6) = 10.2\text{ eV}\)).
+</p>
+<p>
+If we send a photon with less than \(10.2\text{ eV}\), it will not be absorbed. If we send slightly more — say \(10.3\text{ eV}\) — the atom cannot absorb the photon, consume \(10.2\text{ eV}\) to transition, and leave the remaining \(0.1\text{ eV}\) behind.
+</p>
+<p>
+Such non-matching photons (that do not match another allowed gap or exceed the \(13.6\text{ eV}\) ionization energy) simply pass straight through — the atom behaves as if it were <strong>transparent</strong> to them.
+</p>
+<p>
+This process of absorbing energy by the atom (or molecule) to transition to a higher quantum state is called <strong>excitation</strong>.
+</p>
+<p>
+Once excited, the atom does not remain in the higher state for long; the typical lifetime is around \(10^{-9}\text{ s}\) to \(10^{-8}\text{ s}\) before it drops back down to the ground state.
+</p>
+<p>
+While returning directly from \(n = 2\) to \(n = 1\), it emits a single photon of \(10.2\text{ eV}\).
+</p>
+<p>
+This process of emitting energy by the atom (or molecule) while transitioning to a lower quantum state is called <strong>de-excitation</strong>.
+</p>
+<h3>General Transitioning</h3>
+<p>
+The electron is not limited to jumping from \(n = 1\) to \(n = 2\) only.
+</p>
+<p>
+For example, its energy at \(n = 3\) is:
+</p>
+\[
+E_3 = \frac{-13.6}{3^2}\text{ eV} = \frac{-13.6}{9}\text{ eV} \approx -1.51\text{ eV}
+\]
+<p>
+The energy difference from the ground state is:
+</p>
+\[
+\Delta E = E_3 - E_1 = -1.51 - (-13.6) = 12.09\text{ eV}
+\]
+<p>
+If we send a photon of <strong>exactly</strong> \(12.09\text{ eV}\), the ground-state atom absorbs it and gets excited — internally, its electron jumps from \(n = 1\) to \(n = 3\).
+</p>
+<p>
+Again, at \(n = 3\), the atom stays in the excited state only briefly (around \(10^{-9}\text{ s}\) to \(10^{-8}\text{ s}\)) before undergoing de-excitation.
+</p>
+<p>
+While de-exciting from \(n = 3\), the atom has <strong>two possible pathways</strong>:
+</p>
+<ul class="model-box">
+<li><strong>Direct pathway (\(n = 3 \to 1\)):</strong> Emits a single photon of \(12.09\text{ eV}\).</li>
+<li><strong>Two-step cascade (\(n = 3 \to 2 \to 1\)):</strong> First emits a photon of \(1.89\text{ eV}\) (\(E_3 - E_2 = -1.51 - (-3.4)\)) to reach \(n = 2\), and then emits a photon of \(10.2\text{ eV}\) (\(E_2 - E_1\)) to return to \(n = 1\).</li>
+</ul>
+</section>
+<section>
+<h2>Cascade and Fluorescence</h2>
+<p>
+An excited atom does not have to always return to the ground level in a single jump.
+</p>
+<p>
+When multiple de-excitation pathways are available, the atom follows one of them probabilistically.
+</p>
+<p>
+A sequence of successive transitions through intermediate energy states is called a cascade.
+</p>
+<div class="insightbox">
+<strong>Fluorescence</strong> is a common natural phenomenon that illustrates a cascade.<br>
+Basically, fluorescence involves high-frequency (short-wavelength) absorption and low-frequency (long-wavelength) emission.<br>
+It is the exact principle behind fluorescent lamps, where mercury vapour emits UV light that is absorbed by the tube's phosphor coating, exciting its atoms.<br>
+This phosphor coating then undergoes staged de-excitation and emits photons in the visible light range.
+</div>
+</section>
+<section>
+<h2>Ionization Energy</h2>
+<p>
+The energy of a hydrogen atom in its ground state (\(n = 1\)) is \(-13.6\text{ eV}\).
+</p>
+<p>
+If we send a photon of \(13.6\text{ eV}\) to an isolated hydrogen atom in the ground state, it absorbs the photon and its electron becomes free from nuclear attraction (\(E = 0\)).
+</p>
+<p>
+In such a case, we do not say that the atom is excited. It is <strong>ionized</strong>, and the phenomenon is called <strong>photoionization</strong>.
+</p>
+<p>
+<strong>Ionization Energy (IE)</strong> is the minimum energy required to ionize an atom (remove its electron to infinity, \(n \to \infty\)).
+</p>
+<p>
+Now, the catch is that, unlike bound states, the unbound states of an electron form a continuous range of possible energies.
+</p>
+<p>
+Therefore, the photon does not need to have one particular energy to cause ionization as it does for excitation.
+</p>
+<p>
+Any photon energy at or above the ionization threshold can produce photoionization, with the excess energy appearing as kinetic energy of the ejected electron:
+</p>
+\[
+h\nu = E_{\text{ionization}} + KE
+\]
+<p>
+For example, the ionization energy of ground-state hydrogen is \(13.6\text{ eV}\).
+</p>
+<p>
+A photon of \(14\text{ eV}\) can ionize it, with approximately \(0.4\text{ eV}\) becoming the kinetic energy of the ejected electron.
+</p>
+<p>
+Thus, atomic absorption has two distinct possibilities:
+</p>
+<ul class="model-box">
+<li><strong>Bound-to-bound transitions:</strong> Absorption occurs at specific discrete photon energies to cause excitation.</li>
+<li><strong>Bound-to-continuum transitions:</strong> Photoionization can occur over a continuous range of photon energies at or above the ionization threshold.</li>
+</ul>
+<p>
+This distinction is important because quantization does not mean that every possible energy transfer involving an atom must occur in discrete amounts. The bound energy states are discrete, whereas the unbound states form a continuum.
+</p>
+<h3>Ionization Potential (IP)</h3>
+<p>
+<strong>Ionization Potential (IP)</strong> is the minimum accelerating potential difference (in volts, \(\text{V}\)) required to impart kinetic energy equal to the ionization energy to an electron.
+</p>
+<p>
+Numerically, IP (in \(\text{V}\)) equals IE (in \(\text{eV}\)). For example, for ground-state hydrogen, \(\text{IE} = 13.6\text{ eV}\) and \(\text{IP} = 13.6\text{ V}\).
+</p>
+<h3>IE Trap</h3>
+<p>
+Remember that IE is simply the minimum energy required to ionize the atom from its <strong>current state</strong>.
+</p>
+<p>
+Examiners know that students often memorize the ground-state formula:
+</p>
+\[
+\text{IE} = 13.6 Z^2\left(\frac{1}{1^2} - \frac{1}{n^2}\right)\text{ eV} \xrightarrow{n \to \infty} 13.6 Z^2\text{ eV}
+\]
+<p>
+However, this holds <strong>only</strong> for an atom in the ground state (\(n = 1\)).
+</p>
+<p>
+If the IE of hydrogen from the <strong>1st excited state</strong> (\(n = 2\)) is asked, it is:
+</p>
+\[
+\text{IE} = 0 - E_2 = \frac{13.6}{2^2}\text{ eV} = \frac{13.6}{4}\text{ eV} = 3.4\text{ eV}
+\]
+</section>
+<section>
+<h2>Spectrum as Fingerprints</h2>
+<p>
+Because every element has its own unique set of discrete internal energy levels, the light it emits or absorbs forms a unique pattern of wavelengths — acting as an atomic <strong>fingerprint</strong>.
+</p>
+<p>
+Emission spectra (and absorption spectra) came to be widely used in analytical chemistry, physics and astronomy to identify elements and compounds in unknown mixtures — and even in distant stars, where we cannot collect a physical sample.
+</p>
+<ul class="model-box">
+<li><strong>In the laboratory (chemical analysis):</strong> A sample heated in a flame or excited in a discharge tube reveals its composition through its characteristic lines. For example, placing a sample containing <strong>sodium</strong> into a flame produces its unmistakable yellow-orange doublet at \(589.0\text{ nm}\) and \(589.6\text{ nm}\).</li>
+<li><strong>In astronomy (stellar composition):</strong> Light traveling from a star passes through the cooler gases in its outer atmosphere, leaving dark absorption lines at the exact wavelengths those elements emit. By matching those dark lines against laboratory spectra on Earth, physicists can determine what a star is made of from light-years away.</li>
+</ul>
+<div class="insightbox">
+Even if an element is present in a mixture alongside other elements, its spectral lines remain intact at their exact wavelengths (provided the atoms are isolated in the gaseous state).<br>
+Spectroscopy essentially lets us read the chemical identity of matter purely by decoding the photons it emits or absorbs.
+</div>
+</section>
+<section>
+<h2>Incandescence vs Emission Spectrum</h2>
+<p>
+Both <strong>incandescence</strong> and <strong>emission spectrum</strong> are natural phenomena that involve matter emitting electromagnetic radiation.
+</p>
+<p>
+The fundamental mechanism behind both phenomenon is same - matter can emit electromagnetic radiation only as quantized energy packets.
+</p>
+<p>
+But the nature of their emission spectrum is different. Incandescence shows a continuous spectrum whereas an emission spectrum of a particular atom is unique.  
+</p>
+<p>
+This difference is not due to the difference in mechanism, but due to difference between the physical condition of the two types of matter and, consequently, in the nature of the spectrum produced.
+</p>
+<p>
+When a dilute gas is excited, its atoms are relatively far apart and can be treated approximately as independent atoms. Each atom has a discrete set of allowed energy states, and therefore it can emit photons only for specific transitions between those states. The result is a <strong>line emission spectrum</strong> containing discrete wavelengths characteristic of the atoms present.
+</p>
+<p>
+If a mixture of different atomic species is excited (like a mixture of \(H\) and \(He^+\)), each species would contribute its own characteristic spectral lines. The observed spectrum would therefore be a combination of the emission spectra of the different constituents of the mixture.
+</p>
+<p>
+Incandescence is different because it occurs in <strong>dense matter</strong> (or bulk matter).
+</p>
+<p>
+This condensed matter has an enormous number of atoms and molecules that are electromagnetically interacting strongly with one another.
+</p>
+<p>
+Their individual atomic energy states are combined, broadened and split into very closely spaced states. A huge number of possible energy transitions therefore contribute to the radiation.
+</p>
+<p>
+These <strong>spectral features overlap so densely that the emitted radiation appears as an effectively continuous spectrum</strong> rather than a collection of isolated lines.
+</p>
+<div class="insightbox">
+In a dilute gas, atoms behave approximately as independent systems.<br>
+Their discrete energy levels therefore produce distinct spectral lines.<br>
+In dense matter, the enormous number of interacting particles produces a very large number of closely spaced and broadened allowed states.<br>
+The resulting radiation appears effectively continuous.<br>
+Thus, a continuous spectrum does not mean that microscopic matter has lost its discrete structure.<br>
+The continuous macroscopic spectrum can emerge from the collective behaviour of a huge number of microscopic constituents.
+</div>
+<p>
+This is why a hot solid such as an incandescent filament produces a broad continuous spectrum, whereas an excited dilute gas produces characteristic emission lines.
+</p>
+</section>
+<section>
+<h2>Sub Topics</h2>
+<div class="chapter-list">
+<a href="./05a-mechanism-common-features.html">1. Common Features</a>
+</div>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bohr Energy | Bohr Model</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./04-bohr-model.html" class="back-btn">
+<span>&larr;</span> Back to Bohr Model
+</a>
+</nav>
+<h1>Bohr Energy</h1>
+<p class="subtitle">
+Energy levels in the Bohr model.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+While Bohr's first two postulates establish the allowed structure of the atom (and are frequently tested through hypothetical changes in the given parameters), the third postulate is the <strong>main operational postulate</strong> of Bohr's model.
+</p>
+<p>
+It describes how an atom occupying an allowed energy state interacts with its surroundings through energy exchange.
+</p>
+<p>
+We can treat a single atom as a system consisting of a nucleus and an electron.
+</p>
+<p>
+We can change the energy of this system by supplying energy to it or extracting energy from it.
+</p>
+<p>
+In atomic physics, these energy exchanges are particularly important because they can be investigated through the <strong>absorption and emission of photons</strong>.
+</p>
+<p>
+An atom's interaction with a photon is quantized at both ends — making it a <strong>1-to-1 interaction</strong>.
+</p>
+<p>
+When an atom absorbs a photon, the atom gains energy. When it emits a photon, the atom loses energy. For a transition between two allowed states, the photon energy corresponds to the energy difference between those states.
+</p>
+<p>
+Since the nucleus is much heavier than the electron, its recoil during these energy exchanges is usually neglected in the standard Bohr treatment. We therefore loosely say that the electron gains or loses energy. Strictly speaking, however, we are describing a change in the energy state of the <strong>electron–nucleus system as a whole (the atom)</strong>.
+</p>
+</section>
+<section>
+<h2>Energy Levels in a Hydrogen-Like Atom</h2>
+<p>
+Before we discuss the third postulate, we need to examine the quantization of energy states in a hydrogen-like atom arising from Bohr's first two postulates.
+</p>
+<p>
+The total energy of the atom as a system is determined by the total mechanical energy of the electron–nucleus system:
+</p>
+<ul class="model-box">
+<li><strong>Kinetic Energy:</strong> The electron revolves around a fixed nucleus, so only the electron is assumed to possess the kinetic energy of the atom.</li>
+<li><strong>Potential Energy:</strong> This represents the electrostatic potential energy of the electron–nucleus system.</li>
+</ul>
+<p>
+The potential energy of the electron–nucleus system is negative (taking \(U(\infty) = 0\)), which indicates that the electrostatic force between them is attractive in nature.
+</p>
+<p>
+Because the electrostatic force is attractive, increasing the separation between them causes this conservative force to do negative work, so the potential energy of the electron–nucleus system increases.
+</p>
+<p>
+If the potential energy of the electron–nucleus system is represented by \(U(r)\), where \(r\) is the distance between the electron and the nucleus, then \(U \uparrow\) when \(r \uparrow\).
+</p>
+<p>
+Thus, \(dU/dr \gt 0\) and \(F = -dU/dr \lt 0\), where the negative sign indicates attraction.
+</p>
+<p>
+We now derive the energy relations, starting with kinetic energy (\(KE_n\)). From the centripetal force relation:
+</p>
+\[
+\frac{mv^2}{r}=\frac{1}{4\pi\epsilon_0}\frac{Ze^2}{r^2} \implies mv^2 = \frac{Ze^2}{4\pi\epsilon_0 r}
+\]
+<p>
+Since \(KE=\frac{1}{2}mv^2\), we get:
+</p>
+\[
+KE = \frac{1}{2}mv^2 = \frac{1}{2}\frac{Ze^2}{4\pi\epsilon_0 r}
+\]
+<p>
+Notice that the kinetic energy of the electron (\(KE\)) is inversely related to \(r\): when \(r \uparrow\), \(KE \downarrow\).
+</p>
+<p>
+Before substituting for \(r_n\), we first determine the potential energy (\(PE\)), because there is a simple and useful relation between \(KE\) and \(PE\).
+</p>
+<p>
+For the electron–nucleus system, the electrostatic potential energy at a separation \(r\) (with \(U(\infty)=0\)) is:
+</p>
+\[
+U(r) = PE = -\frac{1}{4\pi\epsilon_0}\frac{Ze^2}{r}
+\]
+<p>
+Comparing the expressions for \(PE\) and \(KE\), we see that:
+</p>
+\[
+PE = -2(KE)
+\]
+<p>
+The total mechanical energy of the atom (\(TE\)) is defined as \(TE = KE + PE\):
+</p>
+\[
+TE = PE + KE = -2(KE) + KE = -(KE)
+\]
+<p>
+Thus,
+</p>
+<div class="math-block">
+\[
+\boxed{TE = -KE}
+\]
+\[
+\boxed{PE = -2KE = 2TE}
+\]
+</div>
+<p>
+We now substitute the expression for \(r_n\) into the kinetic energy relation:
+</p>
+\[
+KE_n = \frac{1}{2}\frac{Ze^2}{4\pi\epsilon_0 r_n}
+\]
+<p>
+We know that:
+</p>
+\[
+r_n = \frac{\epsilon_0 h^2}{\pi m e^2}\frac{n^2}{Z}
+\]
+<p>
+Therefore,
+</p>
+\[
+KE_n = \frac{1}{2}\frac{Ze^2}{4\pi\epsilon_0}\left(\frac{\pi m e^2}{\epsilon_0 h^2}\frac{Z}{n^2}\right)
+\]
+<p>
+On simplifying:
+</p>
+<div class="math-block">
+\[
+\boxed{KE_n = \frac{me^4}{8\epsilon_0^2 h^2}\frac{Z^2}{n^2}}
+\]
+\[
+\boxed{KE_n = 13.6\frac{Z^2}{n^2}\text{ eV}}
+\]
+</div>
+<p>
+We have already established that \(TE = -KE\). Hence, the total energy of the atom (often loosely called the energy of the electron) in the \(n\)-th allowed orbit is:
+</p>
+<div class="math-block">
+\[
+\boxed{TE_n = -\frac{me^4}{8\epsilon_0^2 h^2}\frac{Z^2}{n^2}}
+\]
+\[
+\boxed{TE_n = -13.6\frac{Z^2}{n^2}\text{ eV}}
+\]
+</div>
+<p>
+Similarly, since \(PE = -2KE = 2TE\), the potential energy of the electron–nucleus system in the \(n\)-th orbit is:
+</p>
+<div class="math-block">
+\[
+\boxed{PE_n = -\frac{me^4}{4\epsilon_0^2 h^2}\frac{Z^2}{n^2}}
+\]
+\[
+\boxed{PE_n = -27.2\frac{Z^2}{n^2}\text{ eV}}
+\]
+</div>
+</section>
+<section>
+<h2>Third Postulate</h2>
+<p>
+The crucial point of the third postulate is that, because the atom has only <strong>discrete allowed energy states</strong>, its energy cannot change by an arbitrary amount.
+</p>
+<p>
+Energy exchange occurs through transitions between these allowed states.
+</p>
+<p>
+When a photon is absorbed, the electron moves from a lower-energy state \(E_i\) to a higher-energy state \(E_f\). The energy of the absorbed photon is:
+</p>
+\[
+h\nu = \frac{hc}{\lambda} = E_f - E_i
+\]
+<p>
+When a photon is emitted, the electron moves from a higher-energy state \(E_i\) to a lower-energy state \(E_f\). The energy of the emitted photon is:
+</p>
+\[
+h\nu = \frac{hc}{\lambda} = E_i - E_f
+\]
+<p>
+Thus, these atomic energy interactions are <strong>quantum-restricted</strong>.
+</p>
+<div class="insightbox">
+Imagine a beggar being offered 0.95 paisa per second for 10 years.<br>
+Because the smallest unit of currency accepted is 1 paisa, the offer is useless to him — he rejects it every time.
+</div>
+<p>
+In the Bohr picture, these transitions are quantum-restricted because, internally, the electron is jumping between discrete stationary orbits.
+</p>
+<div class="insightbox">
+This also implies that an \(\text{H}^+\) ion (a bare proton with no bound electron) can no longer interact in this way through electronic transitions.
+</div>
+<p>
+The <strong>quantized nature of the atom's interaction with its surroundings</strong> is therefore a direct consequence of its <strong>quantized internal structure</strong>: the electron is restricted to certain stationary orbits, and the atom can exchange only the energy differences between those allowed states.
+</p>
+<div class="insightbox">
+This energy exchange is our direct experimental window into an atom.<br>
+We send energy carriers — such as photons or energetic electrons (and other particles) — toward the atom, apply conservation of energy, and measure the energy absorbed or emitted.<br>
+The third postulate therefore connects the <strong>internal quantized structure of the atom</strong> to its <strong>observable experimental behaviour</strong>.
+</div>
+<p>
+The typical lifetime of an excited state before it undergoes such a transition is very short — on the order of \(10^{-9}\text{ s}\) to \(10^{-8}\text{ s}\) for many allowed atomic transitions.
+</p>
+</section>
+<section>
+<h2>Questions</h2>
+<p>
+Many a time, the energy derivation is used for hypothetical questions.
+</p>
+<div class="examplebox">
+<h3>JEE Advanced 2020:</h3>
+<p>
+A particle of mass \(m\) moves in circular orbits with potential energy \(V(r) = Fr\), where \(F\) is a positive constant and \(r\) is its distance from the origin. Its energies are calculated using the Bohr model. If the radius of the particle's orbit is denoted by \(R\) and its speed and energy are denoted by \(v\) and \(E\), respectively, then for the \(n^{\text{th}}\) orbit (here \(h\) is Planck's constant):
+</p>
+<p>
+(1) \(R \propto n^{1/3}\) and \(v \propto n^{2/3}\)<br>
+(2) \(R \propto n^{2/3}\) and \(v \propto n^{1/3}\)<br>
+(3) \(E = \frac{3}{2}\left(\frac{n^2 h^2 F^2}{4\pi^2 m}\right)^{1/3}\)<br>
+(4) \(E = 2\left(\frac{n^2 h^2 F^2}{4\pi^2 m}\right)^{1/3}\)
+</p>
+<h3>Solution:</h3>
+<p>
+The force acting on the particle is:
+\[
+f(r) = -\frac{dV}{dr} = -F
+\]
+The negative sign indicates a constant attractive central force of magnitude \(F\).<br>
+Notice that this should always be the case for a bound system: \(dV/dr \gt 0\) and \(f(r) = -dV/dr \lt 0\) since the force is attractive.<br>
+For a circular orbit of radius \(R\), this provides the required centripetal force:
+\[
+\frac{mv^2}{R} = F \implies R = \frac{mv^2}{F}
+\]
+From Bohr's second postulate (angular momentum quantization):
+\[
+mvR = n\frac{h}{2\pi}
+\]
+Substituting for \(R\) into the second postulate relation:
+\[
+mv\left(\frac{mv^2}{F}\right) = n\frac{h}{2\pi} \implies \frac{m^2 v^3}{F} = \frac{nh}{2\pi}
+\]
+\[
+v^3 = \frac{nhF}{2\pi m^2} \implies v = \left(\frac{nhF}{2\pi m^2}\right)^{1/3} \implies v \propto n^{1/3}
+\]
+Now, substituting \(v\) back into \(R = \frac{mv^2}{F}\):
+\[
+R = \frac{m}{F}\left(\frac{n^2 h^2 F^2}{4\pi^2 m^4}\right)^{1/3} = \left(\frac{n^2 h^2}{4\pi^2 m F}\right)^{1/3} \implies R \propto n^{2/3}
+\]
+Thus, option <strong>(2)</strong> is correct.<br>
+Finally, the total energy \(E\) is the sum of kinetic energy and potential energy:
+\[
+KE = \frac{1}{2}mv^2 = \frac{1}{2}FR
+\]
+\[
+PE = V(R) = FR
+\]
+\[
+E = KE + PE = \frac{1}{2}FR + FR = \frac{3}{2}FR
+\]
+Substituting the expression for \(R\):
+\[
+E = \frac{3}{2}F\left(\frac{n^2 h^2}{4\pi^2 m F}\right)^{1/3} = \frac{3}{2}\left(\frac{n^2 h^2 F^2}{4\pi^2 m}\right)^{1/3}
+\]
+Thus, option <strong>(3)</strong> is also correct.<br>
+<strong>Correct Answer:</strong> (2) and (3)
+</p>
+</div>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>

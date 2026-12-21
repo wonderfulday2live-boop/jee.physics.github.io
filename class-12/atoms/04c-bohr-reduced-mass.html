@@ -64,125 +64,58 @@ The transition itself takes place over a very short time, typically on the order
 </p>
 </section>
 <section>
-<h2>Energy Levels in Hydrogen like Atom</h2>
+<h2>Energy Levels in Hydrogen Atom</h2>
 <p>
-The total energy of the atom as a complete system, is determined by the total mechanical energy of the entire atom system:
+The total energy of the electron in the \( n \)-th orbit is the sum of its kinetic energy (due to its motion) and its electrostatic potential energy (due to the nucleus).
 </p>
-<ul class="model-box">
-<li><strong>Kinetic Energy:</strong> The electron revolves around a fixed nucleus. So, only electron is assumed to have Kinetic Energy of the atom.</li>
-<li><strong>Potential Energy:</strong> This represents the electric potential energy of the electron-nucleus system.</li>
+<ul>
+<li><strong>Kinetic Energy (\(K_n\)):</strong> \( K_n = \frac{1}{2}mv_n^2 = \frac{1}{8\pi\epsilon_0}\frac{Ze^2}{r_n} \)</li>
+<li><strong>Potential Energy (\(U_n\)):</strong> \( U_n = \frac{1}{4\pi\epsilon_0}\frac{(Ze)(-e)}{r_n} = -\frac{1}{4\pi\epsilon_0}\frac{Ze^2}{r_n} \)</li>
 </ul>
-<p>
-The potential energy of the electron-nucleus system is negative which indicates that the electrostatic force between them is attractive in nature.
-</p>
-<p>
-As the electrostatic force is attractive, if the distance between them increases, then the attractive force does negative work and the electric potential energy of the electron-nucleus system increases.
-</p>
-<p>
-If the potential energy of the electron-nucleus system is represented by \(U(r)\) , where \(r\) is the distance between electron and nucleus, then \(U \uparrow\) when \(r \uparrow\) .
-</p>
-<p>
-Thus, \(dU/dr \gt 0\) and \(F = -dU/dr \lt 0\) . Negative force indicates attraction.
-</p>
-<p>
-We now derive energy relations. Mathematically, we can start with Kinetic Energy \(KE_n\) first. This is because we know the centripetal force relation
-</p>
-\[
-\frac{mv^2}{r}=\frac{1}{4\pi\epsilon_0}\frac{Ze^2}{r^2} \qquad mv^2 = \frac{Ze^2}{4\pi\epsilon_0r}
-\]
-<p>
-We know that \(KE=\frac{1}{2}mv^2\) and so: 
-</p>
-\[
-KE = \frac12mv^2 = \frac12\frac{Ze^2}{4\pi\epsilon_0r}
-\]
-<p>
-Before substituting for \(r_n\) , we first determine potential energy (\(PE\)) as well. This is because there is an interesting relation between KE and PE.
-</p>
-<p>
-For the electron-nucleus system, the electrostatic potential energy at a separation \(r\) is
-</p>
-\[
-U(r)=U=PE=-\frac{1}{4\pi\epsilon_0}\frac{Ze^2}{r}
-\]
-<p>
-Thus, by observing the expression for both - PE and KE, we can say that: 
-</p>
-\[
-PE=-2(KE)
-\]
-<p>
-The total mechanical energy of the atom (\(TE\)) is by definition given as \(E=K+U\):
-</p>
-\[
-TE = PE+KE = -2(KE) + KE = -(KE)
-\]
-<p>
-Thus,
-</p>
-<div class="math-block">
-\[
-\boxed{TE=-KE}
-\]
-\[
-\boxed{PE=-2KE=2TE}
-\]
+<p>Total Energy \( E_n = K_n + U_n = -\frac{1}{8\pi\epsilon_0}\frac{Ze^2}{r_n} \). Notice that \( E_n = -K_n \) and \( U_n = 2E_n \).</p>
+<p>Substituting the expression for \( r_n \), we get the energy quantization formula:</p>
+<div class="model-box">
+<p><strong>Total Energy in \(n\)-th orbit (\(E_n\)):</strong></p>
+\[ E_n = -\frac{m e^4}{8\epsilon_0^2 h^2} \cdot \frac{Z^2}{n^2} \]
+\[ E_n = -13.6 \frac{Z^2}{n^2} \text{ eV} \]
 </div>
-<p>
-We now substitute the expression for \(r_n\) into the kinetic energy relation:
-</p>
-\[
-KE_n=\frac12\frac{Ze^2}{4\pi\epsilon_0r_n}
-\]
-<p>
-We know that
-</p>
-\[
-r_n=\frac{\epsilon_0h^2}{\pi me^2}\frac{n^2}{Z}
-\]
-<p>
-Therefore,
-</p>
-\[
-KE_n=\frac12\frac{Ze^2}{4\pi\epsilon_0}\frac{1}{\frac{\epsilon_0h^2}{\pi me^2}\frac{n^2}{Z}}
-\]
-<p>
-On simplifying,
-</p>
-\[
-KE_n=\frac{me^4}{8\epsilon_0^2h^2}\frac{Z^2}{n^2}
-\]
-<div class="math-block">
-\[
-\boxed{KE_n=\frac{me^4}{8\epsilon_0^2h^2}\frac{Z^2}{n^2}}
-\]
-\[
-\boxed{KE_n=13.6\frac{Z^2}{n^2}\text{ eV}}
-\]
+<div class="insightbox">
+<p>The negative sign in the total energy indicates that the electron is <strong>bound</strong> to the nucleus. If energy is supplied such that the total energy becomes positive or zero, the electron will escape the atom (ionization).</p>
 </div>
+</section>
+<section>
+<h2>Correction for Nuclear Motion (Reduced Mass)</h2>
 <p>
-We have already established that \(TE=-KE\) .
+In deriving the above formulas, we assumed the nucleus is infinitely heavy and remains stationary while the electron revolves around it. In reality, both the nucleus (mass \( M \)) and the electron (mass \( m \)) revolve around their common center of mass.
 </p>
-<p>
-Hence, the total energy of the electron in the \(n\)-th allowed orbit is
-</p>
-<div class="math-block">
-\[
-\boxed{TE_n=-\frac{me^4}{8\epsilon_0^2h^2}\frac{Z^2}{n^2}}
-\]
-\[
-\boxed{TE_n=-13.6\frac{Z^2}{n^2}\text{ eV}}
-\]
+<p>To account for this, we replace the mass of the electron \( m \) with the <strong>reduced mass</strong> \( \mu \) of the system:</p>
+\[ \mu = \frac{m \cdot M}{m + M} \]
+<p>Since the nucleus is much heavier than the electron (\( M \gg m \)), \( \mu \approx m \), which is why the previous formulas hold well. However, for precision spectroscopy or for positronium (an electron and a positron revolving around each other, where \( M = m \)), the reduced mass must be used.</p>
+<div class="model-box">
+<p><strong>Corrected Rydberg Energy:</strong> Using reduced mass \( \mu \), the modified energy levels are:</p>
+\[ E_n' = \left(\frac{\mu}{m}\right) E_n \]
 </div>
+</section>
+<section>
+<h2>Correction for Nuclear Motion (Reduced Mass)</h2>
 <p>
-Similarly, since \(PE=-2KE=2TE\) , the potential energy of the electron in the \(n\)-th orbit is
+In the standard Bohr model, we assume the nucleus is infinitely heavy and remains stationary while the electron revolves around it. In reality, both the nucleus (mass \(M\)) and the electron (mass \(m\)) revolve around their common centre of mass.
 </p>
-<div class="math-block">
+<p>
+To account for this, we replace the mass of the electron \(m\) with the <strong>reduced mass</strong> \(\mu\) of the system:
+</p>
 \[
-\boxed{PE_n=-\frac{me^4}{4\epsilon_0^2h^2}\frac{Z^2}{n^2}}
+\mu = \frac{m \cdot M}{m + M}
 \]
+<p>
+Since the nucleus is much heavier than the electron (\(M \gg m\)), \(\mu \approx m\), which is why the standard formulas hold well. However, for precision spectroscopy or for positronium (an electron and a positron revolving around each other, where \(M = m\) and \(\mu = m/2\)), the reduced mass must be used.
+</p>
+<div class="model-box">
+<p>
+<strong>Corrected Rydberg Energy:</strong> Using the reduced mass \(\mu\), the modified energy levels are:
+</p>
 \[
-\boxed{PE_n=-27.2\frac{Z^2}{n^2}\text{ eV}}
+E_n' = \left(\frac{\mu}{m}\right) E_n
 \]
 </div>
 </section>

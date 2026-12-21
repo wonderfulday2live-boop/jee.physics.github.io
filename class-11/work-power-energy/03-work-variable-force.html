@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Work by a Variable Force | Work, Power & Energy</title>
+<title>Work by a Variable Force | Work, Power &amp; Energy</title>
 <link rel="stylesheet" href="./assets/css/style.css">
 <script src="./assets/js/math.js"></script>
 </head>
@@ -16,118 +16,139 @@
 </nav>
 <h1>Work by a Variable Force</h1>
 <p class="subtitle">
-Calculus involving Dot Product of Vectors.
+Calculus involving the dot product of vectors.
 </p>
 <section>
-<h2>Vector Algebra of Work</h2>
+<h2>Concept</h2>
 <p>
-The expression \(W = \vec{F}\cdot\vec{s}\) gives the work done when the force remains constant throughout the displacement.
+We already learned in the previous topic that the most general mathematical expression for work is the component form:
+</p>
+<div class="math-block">
+\[
+W_{A \to B,\,C} = \int_C \vec{F}\cdot d\vec{s} = \int_C F_x\,dx + \int_C F_y\,dy + \int_C F_z\,dz
+\]
+</div>
+<p>
+This applies when any general force \(\vec{F} = F_x\hat{i} + F_y\hat{j} + F_z\hat{k}\) is exerted on a particle (or point of application) displaced from an initial position \(A(x_1, y_1, z_1)\) to a final position \(B(x_2, y_2, z_2)\) along a specified path \(C\).
 </p>
 <p>
-In many physical situations, however, the force changes from point to point—a situation called a <strong>variable force</strong>, where the force is different at different locations in space.
-</p>
-<p>
-Examples include a spring being compressed, a charge moving through a non-uniform field, or an object moving through a varying gravitational field.
-</p>
-<p>
-For a variable force situation, when we know the path connecting \(\vec{r}_1\) and \(\vec{r}_2\), we divide the path into infinitesimally small segments:
+What the component form does is split the 3D line integral into three 1D scalar integrals. When we write:
 </p>
 \[
-d\vec{s} = d\vec{r} = dx\,\hat{i} + dy\,\hat{j} + dz\,\hat{k}
+W_{A \to B,\,C} = \int_{\vec{r}_A}^{\vec{r}_B} \vec{F}\cdot d\vec{s}
 \]
 <p>
-Over each such segment \(d\vec{s}\), the variable force \(\vec{F} = F_x\hat{i} + F_y\hat{j} + F_z\hat{k}\) can be treated as approximately constant, allowing the work done over that infinitesimal displacement to be written as:
-</p>
-\[
-\delta W = \vec{F} \cdot d\vec{s} = F_x\,dx + F_y\,dy + F_z\,dz
-\]
-<p>
-The total work is obtained by summing the work done over all infinitesimal segments along the path:
-</p>
-\[
-W_C = \int_C \vec{F}\cdot d\vec{s} = \int_C \delta W
-\]
-<p>
-And now, the important question is how to write this integration so that it gives the accumulation of infinitesimal work done at each \(d\vec{s}\).
+this notation means: take the path \(C\) with endpoints \(\vec{r}_A\) and \(\vec{r}_B\), and divide it into an infinite number of infinitesimal line elements \(d\vec{s}\) along the path.
 </p>
 <p>
-We know \(\vec{r}_1\) and \(\vec{r}_2\) — the initial and final positions, given by:
-</p>
-\[
-\vec{r}_1 = x_1\hat{i} + y_1\hat{j} + z_1\hat{k} \qquad \vec{r}_2 = x_2\hat{i} + y_2\hat{j} + z_2\hat{k}
-\]
-<p>
-Using these, we put the appropriate coordinate limits:
-</p>
-\[
-W_C = \int_C \delta W = \int_{x_1}^{x_2} F_x\,dx + \int_{y_1}^{y_2} F_y\,dy + \int_{z_1}^{z_2} F_z\,dz
-\]
-<p>
-Notice that information about the path is <strong>not</strong> encoded in the limits. It is encoded in how \(F_x\), \(F_y\), and \(F_z\) vary along the path.
+Over each infinitesimal displacement \(d\vec{s}\), the force is treated as essentially constant, so we compute the infinitesimal work done at that point as \(\delta W = \vec{F}\cdot d\vec{s}\), and then sum (integrate) all such contributions along \(C\).
 </p>
 <p>
-Students are often confused about what \(F_x\) is. It is not that \(F_x\) must only be a function of \(x\)—it is simply the component of force along \(\hat{i}\), which in general can depend on \(x\), \(y\), and \(z\).
+The most common doubt here is how the path \(C\) is expressed mathematically—we address that in the next section.
 </p>
 <p>
-Together, two things determine how the force components are evaluated during integration: the force-field relations (such as \(F_x = f(x,y,z)\)) and the geometric relation among the coordinates themselves along the path.
+Here we address another common doubt. When we write \(\vec{F} = F_x\hat{i} + F_y\hat{j} + F_z\hat{k}\), students are often confused about what \(F_x\) is. It does <strong>not</strong> mean \(F_x\) must only be a function of \(x\)—it is simply the component of force along \(\hat{i}\), which in general can depend on \(x\), \(y\), and \(z\).
+</p>
+<h3>Use of Component Form</h3>
+<p>
+While the component form is convenient for constant 3D vectors, its main use is in physical situations where the force changes from point to point—a <strong>variable force</strong>, which takes different values at different locations in space.
+</p>
+<p>
+Examples include a spring being compressed, a charge moving through a non-uniform electric field, or an object moving through a varying gravitational field.
 </p>
 <div class="insightbox">
-Work by a variable force cannot be solved using the geometric definition of the dot product (\(\vec{F}\cdot\vec{s} = |\vec{F}|\,|\vec{s}|\,\cos\theta\)).<br>
-Calculus provides the summation tool to accumulate an infinite number of individual infinitesimal work contributions.
+Work by a variable force cannot be conveniently solved using the geometric definition of the dot product (\(\vec{F}\cdot\vec{s} = |\vec{F}|\,|\vec{s}|\,\cos\theta\)) — <strong>AVOID</strong>.<br>
+Calculus provides the summation tool to accumulate an infinite number of infinitesimal work contributions.
 </div>
 </section>
 <section>
-<h2>Where Is the Path Information?</h2>
-<div class="examplebox">
-<h3>Illustration</h3>
+<h2>Path Encoding</h2>
 <p>
-Consider a force field (in SI units): \(\vec{F}=x\hat{j}\). A particle moves from \(A=(0,0)\) to \(B=(1,1)\). We want to calculate the work done by this force along two different paths connecting these points: Path 1 along the straight line \(y=x\), and Path 2 along the curve \(y=x^2\).
+To evaluate a line integral mathematically, a path \(C\) is encoded using two distinct pieces of information:
+</p>
+<ul class="model-box">
+<li><strong>Equation of the curve traversed:</strong> Defines the geometric relationship between coordinates at every point on the path (for example, \(y = x\)).</li>
+<li><strong>Endpoints and direction:</strong> Specifies the starting point and the ending point—telling us both the limits of integration and the direction in which the curve is traversed.</li>
+</ul>
+<p>
+For example, saying <em>"the path is along the line \(y = x\) from \((0,0)\) to \((1,1)\)"</em> completely encodes the path:
+</p>
+<ul class="model-box">
+<li>The curve equation \(y = x\) gives us both \(y\) in terms of \(x\) and the relation between differentials (\(dy = dx\)), allowing us to reduce the integral to a single variable.</li>
+<li>The endpoints \((0,0) \to (1,1)\) fix the integration limits from \(x = 0\) (lower limit) to \(x = 1\) (upper limit). Reversing the direction to \((1,1) \to (0,0)\) swaps the limits and flips the sign of the work done.</li>
+</ul>
+</section>
+<section>
+<h2>Solved Examples</h2>
+<p>
+Let us now examine how the two components of path information—the <strong>path equation</strong> and the <strong>path endpoints</strong>—are used in practice.
+</p>
+<div class="examplebox">
+<h3>Path Equation</h3>
+<p>
+Consider a force field (in SI units): \(\vec{F} = x\hat{j}\). A particle moves from \(A = (0,0)\) to \(B = (1,1)\). We want to calculate the work done by this force along two different paths connecting these points: Path 1 along the straight line \(y = x\), and Path 2 along the curve \(y = x^2\).
 </p>
 <h3>Solution</h3>
 <p>
-Resolve the Cartesian components of force from the given expression (\(\vec{F}=x\hat{j}\)). We need 2D resolution only:
+Resolve the Cartesian components of force from the given expression (\(\vec{F} = x\hat{j}\)):
 </p>
 \[
-F_x=0 \qquad F_y = x
+F_x = 0 \qquad F_z = 0 \qquad F_y = x
 \]
+<p>
+Physically, this force always acts along \(\pm\hat{j}\), and its value depends on the \(x\)-coordinate of the particle's position.
+</p>
+<p>
+By dimension reduction, we only need a 2D resolution of the force (we do not need \(F_z\)) because the entire path lies in the \(xy\)-plane, so \(dz = 0\) throughout.
+</p>
 <p>
 Therefore, the work integral becomes:
 </p>
 \[
-W_C = \int_{x_1}^{x_2} F_x\,dx + \int_{y_1}^{y_2} F_y\,dy = 0 + \int_{y_1}^{y_2} F_y\,dy = \int_0^1 x\,dy
+W_C = \int_{x_i}^{x_f} F_x\,dx + \int_{y_i}^{y_f} F_y\,dy = 0 + \int_{y_i}^{y_f} F_y\,dy = \int_{y_i = 0}^{y_f = 1} x\,dy
 \]
 <p>
 The integration limits are determined by the initial and final \(y\)-coordinates:
 </p>
 \[
-A(x_1,y_1) = (0,0) \qquad B(x_2,y_2) = (1,1)
+A(x_i,y_i) = (0,0) \qquad B(x_f,y_f) = (1,1)
 \]
 <p>
-We cannot solve this integral without knowing the path equation.
+We cannot solve this integral without knowing the path equation, because we cannot integrate \(x\) with respect to \(y\) without knowing how \(x\) changes with respect to \(y\).
 </p>
 <p>
-That is how we know the value of \(x\) at each point during the motion — from the information of the path followed.
+That information—the value of \(x\) at each point during the motion—comes directly from the path followed.
 </p>
 <h3>Path 1: Straight-Line Path</h3>
 <p>
-The particle travels along the straight line \(y=x\).
+The particle travels along the straight line \(y = x\).
 </p>
 <p>
 Substitute this path relation into the work integral:
 </p>
 \[
 \begin{aligned}
-W_1 &= \int_0^1 x\,dy \\
-&= \int_0^1 y\,dy \\
+W_1 &= \int_{y_i = 0}^{y_f = 1} x\,dy \\
+&= \int_{y_i = 0}^{y_f = 1} y\,dy \\
 &= \left[\frac{y^2}{2}\right]_0^1
 \end{aligned}
 \]
 \[
 \boxed{W_1 = \frac{1}{2}\,\text{J}}
 \]
+<p>
+Equivalently, rather than substituting \(x = y\), we can change the integration variable using the differential relation derived from the path equation (\(dy = dx\)):
+</p>
+\[
+\begin{aligned}
+W_1 &= \int_{y_i = 0}^{y_f = 1} x\,dy \\
+&= \int_{x_i = 0}^{x_f = 1} x\,dx \\
+&= \left[\frac{x^2}{2}\right]_0^1 = \frac{1}{2}\,\text{J}
+\end{aligned}
+\]
 <h3>Path 2: Curved Path</h3>
 <p>
-The particle travels along the curve \(y=x^2\).
+The particle travels along the curve \(y = x^2\).
 </p>
 <p>
 Expressing \(x\) in terms of \(y\): \(x = \sqrt{y}\) (since \(x \ge 0\) along this path).
@@ -137,8 +158,8 @@ Substitute this path relation into the same work integral:
 </p>
 \[
 \begin{aligned}
-W_2 &= \int_0^1 x\,dy \\
-&= \int_0^1 \sqrt{y}\,dy \\
+W_2 &= \int_{y_i = 0}^{y_f = 1} x\,dy \\
+&= \int_{y_i = 0}^{y_f = 1} \sqrt{y}\,dy \\
 &= \left[\frac{2}{3}y^{3/2}\right]_0^1
 \end{aligned}
 \]
@@ -151,9 +172,9 @@ W_2 &= \int_0^1 x\,dy \\
 Notice that both cases have:
 </p>
 <ul class="model-box">
-<li>The same force field: \(\vec{F}=x\hat{j}\).</li>
-<li>The same initial position: \(A=(0,0)\).</li>
-<li>The same final position: \(B=(1,1)\).</li>
+<li>The same force field: \(\vec{F} = x\hat{j}\).</li>
+<li>The same initial position: \(A = (0,0)\).</li>
+<li>The same final position: \(B = (1,1)\).</li>
 <li>The same integration limits: \(0\) to \(1\), along the \(y\)-coordinate.</li>
 </ul>
 <p>
@@ -166,22 +187,16 @@ W_1 = \frac{1}{2}\,\text{J} \qquad W_2 = \frac{2}{3}\,\text{J}
 <strong>So where did the path information enter the calculation?</strong>
 </p>
 <p>
-It entered through the relationship between \(x\) and \(y\) along the path. This relationship determined the value of the force component \(F_y=x\) at each point during the motion.
+It entered through the relationship between \(x\) and \(y\) along the path. This relationship determined the value of the force component \(F_y = x\) at each point during the motion.
 </p>
 <div class="insightbox">
-The integration limits specify the initial and final coordinate values.<br>
-They do not, by themselves, specify the path.<br>
-The path information enters through the coordinate relationships used to evaluate the force components during integration.<br>
+The integration limits specify only the initial and final coordinate values.<br>
+They do not, by themselves, specify the entire path.<br>
+The path equation enters through the coordinate relationship used to evaluate the force components during integration.<br>
 Thus, even when the force field and the endpoints remain unchanged, changing the path can change the accumulated work.
 </div>
-</section>
-<section>
-<h2>Limits of Integration — Direction Information</h2>
-<p>
-It's not that the limits do not contain any information about displacement. The path information may be contained in the expressions, but information about the direction of traversal is determined by the limits.
-</p>
 <div class="examplebox">
-<h3>Illustration</h3>
+<h3>Path Endpoints</h3>
 <p>
 Consider projectile motion along a parabolic path. A particle of mass \(m\) is projected ground-to-ground with speed \(u\) at an angle \(\theta\) with the horizontal. Calculate the work done by the gravitational force in two cases: when the particle moves from the ground to maximum height, and when the particle returns from maximum height back to the ground.
 </p>
@@ -193,16 +208,16 @@ Formulate the expression for gravitational force in Cartesian component form: \(
 F_x = 0 \qquad F_y = -mg
 \]
 <p>
-To formulate the work integral, we need the coordinates of the key points. The particle is projected from \(O(0,0)\). Let the range be \(R\) and maximum height be \(H\). The point of maximum height is \(A(R/2, H)\) and the landing point is \(B(R,0)\). We express \(R\) and \(H\) in terms of the given quantities \(u\) and \(\theta\):
+To formulate the work integral, we need the coordinates of the key points. The particle is projected from \(O(0,0)\). Let the range be \(R\) and maximum height be \(H\). The point of maximum height is \(A(R/2, H)\) and the landing point is \(B(R,0)\). Expressing \(H\) and \(R\) in terms of the given quantities \(u\) and \(\theta\):
 </p>
 \[
-H = \frac{u^2\sin^2\theta}{2g} \qquad R = \frac{4H}{\tan\theta}
+H = \frac{u^2\sin^2\theta}{2g} \qquad R = \frac{u^2\sin 2\theta}{g}
 \]
 <p>
 Therefore, the work integral becomes:
 </p>
 \[
-W_C = \int_{x_1}^{x_2} F_x\,dx + \int_{y_1}^{y_2} F_y\,dy = 0 + \int_{y_1}^{y_2} -mg\,dy
+W_C = \int_{x_1}^{x_2} F_x\,dx + \int_{y_1}^{y_2} F_y\,dy = 0 + \int_{y_1}^{y_2} (-mg)\,dy
 \]
 <p>
 <strong>The integration limits are determined by the initial and final coordinates, and hence they determine the direction of traversal along the path.</strong>
@@ -219,9 +234,9 @@ Substitute these as limits into the work integral:
 </p>
 \[
 \begin{aligned}
-W_1 &= \int_{0}^{H} -mg\,dy \\
-&= -mg\,\int_{0}^{H} dy \\
-&= -mg\,\left[y\right]_{0}^{H}
+W_1 &= \int_{0}^{H} (-mg)\,dy \\
+&= -mg\int_{0}^{H} dy \\
+&= -mg\left[y\right]_{0}^{H}
 \end{aligned}
 \]
 \[
@@ -239,9 +254,9 @@ Substitute these as limits into the work integral:
 </p>
 \[
 \begin{aligned}
-W_2 &= \int_{H}^{0} -mg\,dy \\
-&= -mg\,\int_{H}^{0} dy \\
-&= -mg\,\left[y\right]_{H}^{0}
+W_2 &= \int_{H}^{0} (-mg)\,dy \\
+&= -mg\int_{H}^{0} dy \\
+&= -mg\left[y\right]_{H}^{0}
 \end{aligned}
 \]
 \[
@@ -250,236 +265,157 @@ W_2 &= \int_{H}^{0} -mg\,dy \\
 </div>
 <h3>What Have We Learned?</h3>
 <p>
-Notice that both cases had the same force, \(\vec{F}_g = -mg\hat{j}\), while the path and direction of vertical traversal were different.
+Notice that both cases had the same force, \(\vec{F}_g = -mg\hat{j}\), while the path and direction of vertical traversal were different. We did not need to use the equation of the path (the parabola) here because the force is constant.
+</p>
+<div class="insightbox">
+<strong>Do Not Change the Sign of \(dy\) in Component Form:</strong><br>
+The differential \(dy\) already represents a general signed infinitesimal displacement along \(\hat{j}\).<br>
+We do <strong>not</strong> manually replace it with \(-dy\) when the particle moves downward.<br>
+Instead, the direction of traversal is encoded entirely by the order of the integration limits:<br>
+During upward motion, \(y\) increases (\(0 \to H\), so \(dy \gt 0\)). During downward motion, \(y\) decreases (\(H \to 0\), so \(dy \lt 0\)).<br>
+Let the force expression carry its sign as a function of the coordinate, and let the limits decide the direction of traversal.<br>
+This confusion happens when students carry over habits from the geometric form (\(|\vec{F}|\,|d\vec{s}|\cos\theta\))—they treat \(dy\) as a positive magnitude \(|dy|\) and try to supply the minus sign manually, which double-counts the sign once the integration limits are reversed.
+</div>
+<div class="examplebox">
+<h3>Geometric Form of Dot Product</h3>
+<p>
+Consider the same projectile from the previous problem. Calculate the work done by gravity during the upward and downward motions using the geometric form of the dot product.
+</p>
+<h3>Solution</h3>
+<p>
+The main issue with the geometric form of the dot product is that the <strong>sign of work must be tracked manually</strong>.
 </p>
 <p>
-The differential \(dy\) represents a general signed infinitesimal displacement along \(\hat{j}\). We do <strong>not</strong> manually change its sign to \(-dy\) when the particle moves vertically downward.
+For this reason, even in the rare cases where it is used for variable forces, we restrict it to situations where the force maintains a constant direction.
 </p>
 <p>
-The direction of traversal is represented by the order of the integration limits.
+The sign of the work should depend solely on the angle \(\theta\) between \(\vec{F}_g\) and \(d\vec{s}\) — and on nothing else.
 </p>
 <p>
-During upward motion, the y-coordinate increases, so the limits are from \(0\) to \(H\) and (\(dy \gt  0\)). During downward motion, the y-coordinate decreases, so the limits are from \(H\) to \(0\) and (\(dy \lt  0\)).
+In the component form, we let the order of integration limits change the sign of work, and we rely on coordinate axes to track increasing or decreasing values.
 </p>
 <p>
-Thus, the integration limits carry information about the direction of traversal along the coordinate axis.
+The geometric form, by contrast, works directly in physical space—like geometry without coordinates.
 </p>
 <p>
-We let the variable force change its magnitude and direction as per the co-ordinate and let the limits decide the direction of traversal.
-</p>
-</section>
-<section>
-<h2>Variable Force \(F(x)\)</h2>
-<p>
-When we write a force as a function of position, such as the spring force
-</p>
-\[
-F(x)=-kx
-\]
-<p>
-many students interpret it as a scalar equation. However, it is actually a one-dimensional vector equation.
+Here, it does not matter whether gravity points along \(\hat{i}\) or \(\hat{j}\).
 </p>
 <p>
-The displacement coordinate \(x\) is a signed quantity. Its magnitude gives the distance from equilibrium, while its sign specifies the direction.
-</p>
-<p>
-Since the force depends on \(x\), both the magnitude and direction of the force are determined by the magnitude and sign of \(x\).
-</p>
-<p>
-For example, if \(x=2\text{ m}\), the object is located 2 m on the positive side of the chosen axis (lets say upwards).
-</p>
-<p>
-The spring force is then \(F = -2k\)
-</p>
-<p>
-That is actually a vector equation and it means that the force has magnitude \(2k\) and acts in the opposite direction of displacement (that is downwards).
-</p>
-<p>
-The sign carries the directional information.
-</p>
-<p>
-To make the vector nature explicit, let the positive direction be represented by the unit vector \(\hat{i}\). The spring force can then be written as
+We simply define \(\hat{f}\) as the unit vector along the force, and express the force using its magnitude and \(\hat{f}\):
 </p>
 \[
-\vec{F}=-kx\,\hat{i} \text{ (same as: } F(x) = -kx \text{ )}
+\vec{F}_g = -mg\hat{j} \quad \text{(irrelevant)} \qquad\qquad \vec{F}_g = |\vec{F}_g|\,\hat{f} \quad \text{(relevant)} \qquad\qquad |\vec{F}_g| = mg
 \]
 <p>
-Consider a general infinitesimal displacement along the same axis:
+In the component form, the chosen sign convention (such as taking vertically upward as positive) affects the sign through the limits of integration:
 </p>
 \[
-d\vec{x}=dx\,\hat{i}.
+\boxed{\int_a^b dx = -\int_b^a dx}
 \]
 <p>
-The general variable quantity \(dx\) is signed (its a 1D vector variable). A positive value represents displacement along \(+\hat{i}\), while a negative value represents displacement along \(-\hat{i}\).
-<p>
-The infinitesimal work done by the force is
+In the geometric form, the result must be independent of any coordinate sign convention, so we treat the displacement element as an unsigned length:
 </p>
 \[
-dW = \vec{F}\cdot d\vec{x} = -kx\hat{i} \cdot dx\hat{i} = -kxdx = F(x)dx 
+\boxed{\int_a^b |dx| = \int_b^a |dx| = |b - a|}
 \]
 <p>
-Thus,
+The geometric expression for infinitesimal work is:
 </p>
 \[
-dW = F(x)\,dx
+\delta W = |\vec{F}_g|\,|d\vec{s}|\cos\theta
 \]
 <p>
-is simply the one-dimensional form of the vector dot product. The vector nature has not disappeared; it is encoded in the signs of \(F(x)\) and \(dx\).
+Using geometry, we isolate the <strong>projection of the infinitesimal displacement along the line of the force</strong>, \(d\vec{s}_f\):
+</p>
+\[
+d\vec{s}_f = \big(|d\vec{s}|\cos\theta\big)\hat{f} \qquad \text{with magnitude} \qquad |d\vec{s}_f| = |d\vec{s}|\,|\cos\theta|
+\]
+<p>
+Notice that even though the actual infinitesimal displacement \(d\vec{s}\) is tangent to the parabola, only its projection along the line of force (the vertical line for gravity) matters.
 </p>
 <p>
-The sign of \(dx\) determines the direction of an infinitesimal displacement. The overall direction of motion is reflected in the limits of integration, which specify the initial and final positions of the motion.
-</p>
-</section>
-<section>
-<h2>Graphical Interpretation: Area Under the F–x Graph</h2>
-<p>
-The integral \(\int_{x_1}^{x_2} F(x)\,dx\) represents the area enclosed between the \(F\text{–}x\) curve, the \(x\)-axis, and the vertical lines at \(x = x_1\) and \(x = x_2\).
+Because \(\vec{F}_g\) and \(d\vec{s}_f\) lie along the same line (\(\pm\hat{f}\)), we use a manual plus–minus sign to indicate whether they point in the same or opposite directions:
 </p>
 <ul>
-<li>If the curve lies above the \(x\)-axis (force in the direction of displacement), the work is positive.</li>
-<li>If the curve lies below the \(x\)-axis (force opposing displacement), the work is negative.</li>
-<li>The net work is the algebraic sum of all such areas.</li>
+<li><strong>Same direction (\(\theta \lt 90^\circ\)):</strong> \(d\vec{s}_f\) is along \(+\hat{f}\), so \(\delta W = +|\vec{F}_g|\,|d\vec{s}_f|\).</li>
+<li><strong>Opposite direction (\(\theta \gt 90^\circ\)):</strong> \(d\vec{s}_f\) is along \(-\hat{f}\), so \(\delta W = -|\vec{F}_g|\,|d\vec{s}_f|\).</li>
 </ul>
-<div class="insightbox">
-Graphical methods are extremely useful in JEE problems where \(F(x)\) is given as a piecewise linear function or a simple shape. Count the area above the axis as positive and below as negative.
-</div>
-</section>
-<section>
-<h2>The Spring Force: A Key Example</h2>
+<h3>Upward Motion (\(O\) to \(A\))</h3>
 <p>
-A spring obeying Hooke's Law exerts a restoring force proportional to its extension or compression:
-</p>
-\[F = -kx\]
-<p>
-Here, \(k\) is the spring constant (stiffness) and \(x\) is the displacement from the natural  (unstretched) length. The negative sign indicates the force is always directed back towards the equilibrium position.
+Gravity acts vertically downward (\(\hat{f}\) is downward). Throughout the upward journey, the particle moves upward, so the angle between \(\vec{F}_g\) and \(d\vec{s}\) is obtuse (\(\theta \gt 90^\circ\)).
 </p>
 <p>
-The work done by the spring force when the spring is compressed or stretched by \(x\) from its natural length is:
+Hence the vertical projection \(d\vec{s}_f\) points along \(-\hat{f}\), opposite to \(\vec{F}_g\).
 </p>
-\[W_{\text{spring}} = \int_0^x (-kx')\,dx' = -\frac{1}{2}kx^2\]
 <p>
-The work done by an external agent stretching the spring from 0 to \(x\) is:
-</p>
-\[W_{\text{external}} = +\frac{1}{2}kx^2\]
-<div class="insightbox">
-The work done by the spring force is always negative when the spring is being deformed from its natural length, because the spring force opposes the displacement. This energy is stored as elastic potential energy.
-</div>
-</section>
-<section>
-<h2>General Work by Spring Between Two Positions</h2>
-<p>
-When a spring moves from compression/extension \(x_1\) to \(x_2\), the work done by the spring force is:
-</p>
-\[W_{\text{spring}} = \int_{x_1}^{x_2} (-kx)\,dx = \frac{1}{2}kx_1^2 - \frac{1}{2}kx_2^2\]
-<p>
-This equals the decrease in the spring's potential energy, which is the defining property of a conservative force.
-</p>
-</section>
-<section>
-<h2>Important Observations</h2>
-<ul>
-<li>Work depends on the path and the force law — for non-conservative forces, the same starting and ending positions can yield different work for different paths.</li>
-<li>For a linear force like the spring, the \(F\text{–}x\) graph is a straight line through the origin, and the area is a triangle: \(W = \frac{1}{2} \times \text{base} \times \text{height}\).</li>
-<li>When the displacement is in the same direction as the axis and the force is one-dimensional, the vector integral reduces to the scalar integral shown above.</li>
-</ul>
-</section>
-<section>
-<h2>Variable Force</h2>
-<p>
-For a variable force \(\vec{F}(\vec{r})\), we divide the path \(C\) from \(A\) to \(B\) into successive infinitesimal directed displacements \(d\vec{s}\). The infinitesimal work done by the force over each segment is:
+Assigning the minus sign manually and integrating the unsigned vertical step length \(|dy|\) from ground to maximum height \(H\):
 </p>
 \[
-\delta W = \vec{F}(\vec{r})\cdot d\vec{s}
+\begin{aligned}
+W_1 &= \int_{O}^{A} \big(-|\vec{F}_g|\,|d\vec{s}_f|\big) \\
+&= -mg \int_{0}^{H} |dy| \\
+&= -mg\,|H - 0|
+\end{aligned}
 \]
-<p>
-The infinitesimal work (\(\delta W\)) can be positive, negative, or zero depending on the angle between the force (\(\vec{F}\)) and the infinitesimal displacement (\(d\vec{s} = d\vec{r}\)).
-</p>
-<div class="insightbox">
-We write infinitesimal work (\(\delta W\)) as:
 \[
-\delta W = \vec{F}(\vec{r})\cdot d\vec{s} \quad \text{and not} \quad \delta W = \vec{F}(\vec{r})\cdot d\vec{r}
+\boxed{W_1 = -mgH = -\frac{1}{2}mu^2\sin^2\theta}
 \]
-This highlights that work is a path-based quantity rather than a position-based one.<br>
-Even if the origin of the coordinate system is shifted and the position coordinates \(\vec{r}\) change, the path (or the trajectory) remains exactly same as a physical entity and its own geometric segments \(d\vec{s}\) .
-</div>
+<h3>Downward Motion (\(A\) to \(B\))</h3>
 <p>
-The direction of the infinitesimal displacement is determined by the direction of the instantaneous velocity at that position, since:
+Throughout the downward journey, the angle between \(\vec{F}_g\) and \(d\vec{s}\) is acute (\(\theta \lt 90^\circ\)).
+</p>
+<p>
+Hence the vertical projection \(d\vec{s}_f\) points along \(+\hat{f}\), in the same direction as \(\vec{F}_g\).
+</p>
+<p>
+Assigning the plus sign manually and integrating the unsigned vertical step length \(|dy|\) from \(H\) to ground:
 </p>
 \[
-d\vec{s} = d\vec{r} = \vec{v}\,dt
+\begin{aligned}
+W_2 &= \int_{A}^{B} \big(+|\vec{F}_g|\,|d\vec{s}_f|\big) \\
+&= +mg \int_{H}^{0} |dy| \\
+&= +mg\,|0 - H|
+\end{aligned}
 \]
-<p>
-The total work done by the force as the object moves from position \(A(\vec{r}_i)\) to position \(B(\vec{r}_f)\) along a specified path \(C\) is obtained by accumulating these infinitesimal contributions:
-</p>
-<div class="math-block">
 \[
-W_{A \to B,C} = \int_C \vec{F}(\vec{r})\cdot d\vec{s}
+\boxed{W_2 = +mgH = +\frac{1}{2}mu^2\sin^2\theta}
 \]
 </div>
+<h3>What Have We Learned?</h3>
 <p>
-We specify the path \(C\), and not merely the initial and final positions. This is because, unlike displacement, work done by a general force can depend on the path followed.
+Both approaches give identical results. However, notice the difference in how they handle signs.
 </p>
 <p>
-For displacement between two positions in space, the path taken does not matter:
-</p>
-\[
-\Delta\vec{r} = \int_C d\vec{r} = \vec{r}_f - \vec{r}_i
-\]
-<p>
-This result is the same for every possible path connecting \(\vec{r}_i\) and \(\vec{r}_f\).
-</p>
-<p>
-However, this need not be true for work. Consider two different paths \(C_1\) and \(C_2\), both starting at \(\vec{r}_i\) and ending at \(\vec{r}_f\).
-</p>
-<p>
-Let \(W_{C_1}\) be the work done by the force along path \(C_1\), and \(W_{C_2}\) be the work done by the same force along path \(C_2\):
+When summing positive vertical step lengths along the path, the accumulated magnitude of vertical displacement is the same in both directions:
 </p>
 \[
-W_{C_1} = \int_{C_1}\vec{F}\cdot d\vec{s} \qquad W_{C_2} = \int_{C_2}\vec{F}\cdot d\vec{s}
+\boxed{\int_{O \to A} |dy| = \int_{A \to B} |dy| = H}
 \]
 <p>
-In general, it is possible that:
+Notice that we write the path limits as \(O \to A\) and \(A \to B\) (rather than reversing numerical limits) to remind ourselves that we are summing unsigned step lengths \(|dy| \ge 0\). In the geometric form, the sign of work is already determined separately by the angle \(\theta\) between \(\vec{F}\) and \(d\vec{s}\).
+</p>
+<p>
+This is fundamentally different from the component form, which uses a standard definite integral with the signed differential \(dy\):
 </p>
 \[
-W_{C_1} \neq W_{C_2}
+\int_0^H dy = H \qquad \int_H^0 dy = -H
 \]
 <p>
-Consider the work done by kinetic friction in two cases. In the first case, an object moves directly from \(A\) to \(B\) along a straight path. In the second case, it moves from \(A\) to \(C\) and then returns from \(C\) to \(B\), following a longer path.
-</p>
-<p>
-Assuming constant kinetic friction, the work done by friction is negative in both cases because friction opposes the direction of motion. However, the longer path involves greater frictional work in magnitude. Thus, the work done in the two cases is different, even though the initial and final positions are identical.
-</p>
-<p>
-In this sense, work and displacement represent different kinds of accumulated physical quantities. However, they share an important property:
-</p>
-<p>
-Neither displacement nor work is a quantity that an object possesses at a single point (or instant). Both are <strong>accumulated quantities</strong> associated with a change during motion:
-</p>
-\[
-\Delta\vec{r} = \int_C d\vec{r} \qquad W_C = \int_C \delta W
-\]
-<p>
-An accumulated quantity may be either path-independent or path-dependent. This distinction determines whether its accumulated value can be represented as a change in a state function:
+Here, reversing the numerical limits reverses the sign of the integral. The geometric and component forms therefore handle direction through two different mathematical mechanisms:
 </p>
 <ul class="model-box">
-<li><strong>Position (\(\vec{r}\))</strong> is a state variable. Its change is determined by the accumulated infinitesimal displacements:
-\[
-\Delta\vec{r} = \int_C d\vec{r} = \vec{r}_f - \vec{r}_i
-\]
-The result depends only on the initial and final positions, irrespective of the path followed.
-</li>
-<li><strong>Kinetic Energy (\(\text{KE}\))</strong> is a state variable. Its change is determined by the accumulated net work, as established by the Work-Energy Theorem:
-\[
-\Delta\text{KE} = \int_C \delta W_{\text{net}}
-\]
-</li>
+<li><strong>Geometric form:</strong> We separately track the magnitude of force (\(|\vec{F}|\)), the unsigned step length (\(|dy|\) or \(|d\vec{s}|\)), and the sign from the angle \(\theta\) between them. Each leg of the motion must be signed manually.</li>
+<li><strong>Component form:</strong> The force component already carries its direction through its sign, while the signed differential \(dy\) and the order of the numerical limits account for the direction of displacement. No manual sign adjustment is needed.</li>
 </ul>
 <p>
-For a general force, the accumulated work up to an intermediate position may depend on the path followed to reach that position. Therefore, work is generally described as a <strong>path function</strong> rather than a state function. For a conservative force, however, work is path-independent and can be expressed as a change in potential energy (with the appropriate sign).
+This is the main reason why the component form is particularly convenient for evaluating work integrals for variable forces.
 </p>
-<p>
-We study work because the <strong>Work-Energy Theorem</strong> directly connects the net work done on a body to the change in its kinetic energy, giving us a powerful way to analyze motion without always tracking acceleration over time.
-</p>
+</section>
+<section>
+<h2>Sub-Topics</h2>
+<div class="chapter-list">
+<a href="./03a-work-graphs.html">1. Work from Graphs</a>
+</div>
 </section>
 <footer>
 <hr>

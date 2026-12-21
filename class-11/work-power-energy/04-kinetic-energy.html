@@ -24,7 +24,7 @@ The energy possessed by an object by virtue of its motion.
 Kinetic energy is the first form of energy that we study in mechanics. It is the energy associated with the motion of an object.
 </p>
 <p>
-Since kinetic energy is a scalar quantity, the kinetic energies of individual particles can be added directly.
+Since kinetic energy is a scalar quantity, the kinetic energies of individual particles belonging to a system, can be added directly.
 </p>
 <p>
 Thus, for a system consisting of multiple particles, its total kinetic energy is the sum of the kinetic energies of all its constituent particles:
@@ -36,34 +36,13 @@ K_{\text{system}} = \sum_{i} K_i
 Kinetic energy represents the motional component of <strong>mechanical energy</strong>.
 </p>
 <p>
-Mechanical energy also includes potential energy associated with the configuration of interacting objects, such as gravitational, elastic, and electrostatic potential energy.
+Mechanical energy also includes potential energy associated with the configuration of interacting objects, such as gravitational, elastic and electrostatic potential energy.
 </p>
 <p>
 The distinction is that kinetic energy is associated with motion, whereas potential energy is associated with the configuration of a system.
 </p>
 <p>
 Potential energies are grouped alongside kinetic energy under mechanical energy because these forms can be converted into one another. For example, a freely falling object loses gravitational potential energy and gains kinetic energy.
-</p>
-<p>
-But why introduce a physical quantity called energy in the first place? The answer begins with <strong>work</strong>.
-</p>
-<p>
-When a force acts on an object through a displacement, it can transfer energy to or from that object.
-</p>
-<p>
-The Work–Energy Theorem establishes a precise relationship between the net work done on a particle and its change in kinetic energy.
-</p>
-<p>
-This gives us a way to study changes in motion through energy, without necessarily tracking the force and acceleration at every instant.
-</p>
-<p>
-Instead, we can compare the initial and final kinetic energies and account for the work done during the process.
-</p>
-<p>
-This idea leads to a much broader framework: <strong>energy accounting and conservation</strong>.
-</p>
-<p>
-Energy can be transferred between systems and converted from one form into another, while the total energy of an isolated system remains conserved.
 </p>
 </section>
 <section>
@@ -96,7 +75,7 @@ K = \frac{1}{2}mv^2
 <div class="insightbox">
 Kinetic energy depends linearly on mass but quadratically on speed.<br>
 Doubling the mass doubles the kinetic energy, whereas doubling the speed quadruples the kinetic energy.<br>
-This quadratic scaling explains why stopping distance and impact damage grow rapidly at high speeds.
+This quadratic scaling explains why stopping distance (\(v^2/2a\)) and impact damage (\(\frac12 m v^2\)) grow rapidly at high speeds.
 </div>
 <h3>Derivation from Work</h3>
 <p>
@@ -123,8 +102,9 @@ Setting \(u = 0\) gives the kinetic energy at speed \(v\) as \(K = \frac{1}{2}mv
 <div class="insightbox">
 This derivation assumed a constant force in one dimension for simplicity.<br>
 For a general variable force \(\vec{F}_{\text{net}}\) along a curved path, integrating \(\delta W = \vec{F}_{\text{net}} \cdot d\vec{s} = m\frac{d\vec{v}}{dt} \cdot \vec{v}\,dt = m(\vec{v} \cdot d\vec{v}) = mv\,dv\) yields the exact same result: \(W_{\text{net}} = \Delta K\).<br>
-This derivation also answers a classic question: <em>"Why is \(K = \frac{1}{2}mv^2\) instead of simply \(mv^2\), just as momentum is defined as \(p = mv\)?"</em><br>
-Because work is defined as \(W = \int \vec{F}\cdot d\vec{s}\), integrating \(mv\,dv\) naturally produces the factor of \(\frac{1}{2}\) so that \(W_{\text{net}} = \Delta K\) holds directly without any extra constant.
+This derivation also answers a classic question: <strong>"Why is \(K = \frac{1}{2}mv^2\) instead of simply \(mv^2\), just as momentum is defined as \(p = mv\)?"</strong><br>
+Because work is defined as \(W = \int \vec{F}\cdot d\vec{s}\), integrating \(mv\,dv\) naturally produces the factor of \(\frac{1}{2}\) so that \(W_{\text{net}} = \Delta K\) holds directly without any extra constant.<br>
+If we would have defined \(K = mv^2\) , then we would have to redefine WET as \(W_{\text{net}} = \frac{1}{2} \Delta K\) .
 </div>
 </section>
 <section>
@@ -149,15 +129,50 @@ This relation is particularly useful in collision and explosion problems, where 
 <section>
 <h2>Frame Dependence</h2>
 <p>
-Kinetic energy is a frame-dependent quantity. The same object has different kinetic energies when observed from different inertial frames, because velocity depends on the choice of reference frame.
+Kinetic energy is a frame-dependent quantity.
+</p>
+<p>
+The same object has different kinetic energies (simultaneously) when observed from different frames, because velocity depends on the choice of reference frame.
 </p>
 <p>
 For example, a ball thrown forward at \(10\,\text{m/s}\) inside a train moving at \(20\,\text{m/s}\) has speed \(30\,\text{m/s}\) relative to the ground frame and \(10\,\text{m/s}\) relative to the train frame—so its kinetic energy in the ground frame is \(9\) times larger than in the train frame.
 </p>
-<div class="insightbox">
-Unlike mass or electric charge, kinetic energy is not frame-invariant (Galilean-invariant).<br>
-However, both work \(W_{\text{net}}\) and change in kinetic energy \(\Delta K\) transform together such that \(\Delta K = W_{\text{net}}\) holds identically in <strong>every</strong> inertial frame—provided all displacements and speeds are measured in that same frame.
-</div>
+<p>
+Even the <strong>change</strong> in kinetic energy (\(\Delta K\)) is generally <em>different</em> in different inertial frames. If a second inertial frame moves at constant velocity \(\vec{u}\) relative to the first, the change in kinetic energy shifts by \(-\vec{u}\cdot\Delta\vec{p}\):
+</p>
+\[
+\Delta K' = \Delta K - \vec{u}\cdot\Delta\vec{p}
+\]
+<p>
+However, the net work \(W_{\text{net}}\) transforms by the exact same amount (\(-\vec{u}\cdot\Delta\vec{p}\)). Because both \(W_{\text{net}}\) and \(\Delta K\) shift together, the Work–Energy Theorem (\(\Delta K = W_{\text{net}}\)) holds identically in <strong>every inertial frame</strong>, provided all displacements and speeds are measured in that same frame.
+</p>
+</section>
+<section>
+<h2>Relative KE</h2>
+<p>
+To calculate relative kinetic energy, we often use the vector form of KE:
+</p>
+\[
+K = \frac{1}{2}mv^2 = \frac{1}{2}m\,(\vec{v})^2 = \frac{1}{2}m\,\vec{v}\cdot\vec{v}
+\]
+<p>
+Here we simply use the fact that the <strong>square of the magnitude</strong> of a vector equals its self dot product (\(v^2 = \vec{v}\cdot\vec{v}\)).
+</p>
+<p>
+The advantage of writing KE this way is that we can directly evaluate relative KE whenever we know the relative velocity vector:
+</p>
+\[
+K_{1/2} = \frac{1}{2}m_1\,(\vec{v}_{1/2})^2 = \frac{1}{2}m_1\,(\vec{v}_{1} - \vec{v}_{2})^2 = \frac{1}{2}m_1\,(\vec{v}_{1} - \vec{v}_{2})\cdot(\vec{v}_{1} - \vec{v}_{2})
+\]
+<p>
+Expanding the dot product:
+</p>
+\[
+K_{1/2} = \frac{1}{2}m_1\left(v_1^2 + v_2^2 - 2\vec{v}_{1}\cdot\vec{v}_{2}\right)
+\]
+<p>
+Even though this expanded form is rarely plugged into directly for basic problems, it is very useful for computing relative KE and is the exact algebraic step used to derive <strong>König's theorem</strong> and related results.
+</p>
 </section>
 <footer>
 <hr>
