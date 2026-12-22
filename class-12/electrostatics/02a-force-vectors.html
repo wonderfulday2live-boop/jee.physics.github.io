@@ -53,6 +53,167 @@ Whenever identical charges are placed symmetrically, always look for symmetry be
 In many cases, the resultant force can be obtained immediately without resolving individual components.
 </div>
 </section>
+<section>
+<h2>Vector Problems of Coulombs Law</h2>
+<p>
+In three-dimensional Coulomb problems, the main difficulty is not physics — it is geometry selection. The correct strategy is to reduce the 3D problem to a 2D symmetry plane before resolving components.
+</p>
+<p>
+For a square pyramid with apex O and square base ABCD (center O′), the correct plane to analyze the field at O is the diagonal symmetry plane AOC — not triangle AOB.
+</p>
+<div class="insightbox">
+<strong>Geometry Selection Principle:</strong><br>
+Always choose a plane that:
+<ul>
+<li>Contains the point of evaluation (O)</li>
+<li>Contains the source charge</li>
+<li>Contains a symmetry axis (OO′)</li>
+</ul>
+This reduces a 3D vector problem to a 2D one.
+</div>
+<svg width="750" height="420" viewBox="0 0 1000 420">
+
+  <!-- ================= LEFT: CORRECT PLANE AOC ================= -->
+
+  <!-- Base square -->
+  <polygon points="150,320 350,320 400,250 200,250"
+   fill="none" stroke="black" stroke-width="2"/>
+
+  <!-- Apex -->
+  <circle cx="275" cy="120" r="4" fill="black"/>
+  <text x="285" y="115">O</text>
+
+  <!-- Base vertices -->
+  <circle cx="150" cy="320" r="4" fill="black"/>
+  <text x="135" y="340">A</text>
+
+  <circle cx="350" cy="320" r="4" fill="black"/>
+  <text x="360" y="340">B</text>
+
+  <circle cx="400" cy="250" r="4" fill="black"/>
+  <text x="410" y="250">C</text>
+
+  <circle cx="200" cy="250" r="4" fill="black"/>
+  <text x="180" y="240">D</text>
+
+  <!-- Edges -->
+  <line x1="275" y1="120" x2="150" y2="320" stroke="black"/>
+  <line x1="275" y1="120" x2="350" y2="320" stroke="black"/>
+  <line x1="275" y1="120" x2="400" y2="250" stroke="black"/>
+  <line x1="275" y1="120" x2="200" y2="250" stroke="black"/>
+
+  <!-- Base center -->
+  <circle cx="275" cy="285" r="4" fill="black"/>
+  <text x="285" y="290">O′</text>
+
+  <!-- Axis -->
+  <line x1="275" y1="120" x2="275" y2="285"
+stroke="blue" stroke-dasharray="6"/>
+
+  <!-- Correct plane AOC -->
+  <polygon points="275,120 150,320 400,250"
+   fill="rgba(0,150,0,0.2)"
+   stroke="green"
+   stroke-width="3"/>
+
+  <text x="210" y="200" fill="green" font-weight="bold">
+Correct: Symmetry Plane AOC
+  </text>
+
+
+  <!-- ================= RIGHT: WRONG PLANE BOC ================= -->
+
+  <!-- Shift everything +500 in x direction -->
+
+  <!-- Base square -->
+  <polygon points="650,320 850,320 900,250 700,250"
+   fill="none" stroke="black" stroke-width="2"/>
+
+  <!-- Apex -->
+  <circle cx="775" cy="120" r="4" fill="black"/>
+  <text x="785" y="115">O</text>
+
+  <!-- Base vertices -->
+  <circle cx="650" cy="320" r="4" fill="black"/>
+  <text x="635" y="340">A</text>
+
+  <circle cx="850" cy="320" r="4" fill="black"/>
+  <text x="860" y="340">B</text>
+
+  <circle cx="900" cy="250" r="4" fill="black"/>
+  <text x="910" y="250">C</text>
+
+  <circle cx="700" cy="250" r="4" fill="black"/>
+  <text x="680" y="240">D</text>
+
+  <!-- Edges -->
+  <line x1="775" y1="120" x2="650" y2="320" stroke="black"/>
+  <line x1="775" y1="120" x2="850" y2="320" stroke="black"/>
+  <line x1="775" y1="120" x2="900" y2="250" stroke="black"/>
+  <line x1="775" y1="120" x2="700" y2="250" stroke="black"/>
+
+  <!-- Base center -->
+  <circle cx="775" cy="285" r="4" fill="black"/>
+  <text x="785" y="290">O′</text>
+
+  <!-- Axis -->
+  <line x1="775" y1="120" x2="775" y2="285"
+stroke="blue" stroke-dasharray="6"/>
+
+  <!-- Wrong plane BOC -->
+  <polygon points="775,120 850,320 900,250"
+   fill="rgba(200,0,0,0.25)"
+   stroke="red"
+   stroke-width="3"/>
+
+  <text x="690" y="200" fill="red" font-weight="bold">
+Wrong: Plane BOC (No Symmetry)
+  </text>
+
+</svg>
+<p>
+The plane AOC contains:
+<ul>
+<li>The apex O</li>
+<li>The diagonal AC</li>
+<li>The symmetry axis OO′</li>
+</ul>
+All electric field vectors due to charges at A and C lie in this plane.
+Their horizontal components cancel by symmetry, and vertical components add.
+</p>
+</section>
+<section>
+<h2>The 2D to 3D Transition: Diagonal Planes</h2>
+<p>
+The primary difficulty in 3D vector problems is identifying the correct plane of symmetry. It is common to default to the outer boundary faces (like triangle BOC), but the correct symmetry lies internally. We can derive the 3D symmetry planes directly by translating the 2D base.
+</p>
+<h3>Step 1: The 2D Foundation</h3>
+<p>
+Consider four equal charges placed at the corners of a square ABCD. To find the electric field at the geometric center \( O' \), we use the diagonal lines AC and BD.
+</p>
+<ul>
+<li>The electric field vectors due to charges at A and C lie entirely along the diagonal line AC. Their horizontal components cancel exactly.</li>
+<li>The field vectors due to charges at B and D lie entirely along the diagonal line BD and also cancel exactly.</li>
+</ul>
+<h3>Step 2: The Vertical Translation to 3D</h3>
+<p>
+Now, translate the center point \( O' \) upward along the perpendicular z-axis to form the apex \( O \) of a square pyramid. 
+</p>
+<ul>
+<li>The 2D diagonal <strong>line AC</strong> extends vertically to form the 3D <strong>plane AOC</strong>.</li>
+<li>The 2D diagonal <strong>line BD</strong> extends vertically to form the 3D <strong>plane BOD</strong>.</li>
+</ul>
+<h3>Step 3: The Symmetry Rule</h3>
+<p>
+Because the diagonal lines governed the symmetry in the 2D square, the diagonal planes govern the symmetry in the 3D pyramid. 
+</p>
+<div class="insightbox">
+<strong>Why the Face Planes Fail:</strong> The triangular face BOC is constructed on the edge BC, not on a diagonal. It does not contain geometrically opposed charges (like A and C), so it lacks the necessary condition for horizontal component cancellation. The resultant field from charges B and C does not align with the central axis \( OO' \).
+</div>
+<p>
+By evaluating the field exclusively within the diagonal planes (AOC and BOD), the 3D vector addition is strictly reduced to two independent 2D problems.
+</p>
+</section>
 <footer>
 <hr>
 <p>By Hitendra K K</p>

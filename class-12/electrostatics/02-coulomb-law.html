@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Electrostatics | Coulomb's Law</title>
+<title>Coulomb's Law | Electrostatics</title>
 <link rel="stylesheet" href="./assets/css/style.css">
 <script src="./assets/js/math.js"></script>
 </head>
@@ -14,239 +14,186 @@
 <span>&larr;</span> Back to Electrostatics
 </a>
 </nav>
-<h1>Coulomb's Law and Superposition</h1>
+<h1>Coulomb's Law</h1>
 <p class="subtitle">
 The quantitative foundation of electrostatic force and multi-charge interactions.
 </p>
 <section>
 <h2>What is Coulomb's Law?</h2>
 <p>
-Coulomb's Law defines the magnitude and direction of the electrostatic force acting between two stationary point charges. It states that the electrostatic force is directly proportional to the product of the magnitudes of the charges and inversely proportional to the square of the distance separating them.
+Coulomb's Law defines the magnitude and direction of the electrostatic force acting between two stationary point charges.
 </p>
 <p>
-The force acts along the straight line joining the two charges. It is an attractive force if the charges are of opposite signs and a repulsive force if they are of the same sign.
+It states that the electrostatic force is directly proportional to the product of the magnitudes of the charges and inversely proportional to the square of the distance separating them.
+</p>
+<p>
+The force acts along the straight line joining the two charges.
+</p>
+<p>
+It is an attractive force if the charges have opposite signs and a repulsive force if they have the same sign.
 </p>
 </section>
 <section>
-<h2>How do we calculate the force? (Scalar Form)</h2>
+<h2>Representation</h2>
+<p>
+This representation builds directly on how we draw a Free Body Diagram (FBD) in Newton’s Laws of Motion (NLM).
+</p>
+<p>
+In an FBD, we show the direction of a force diagrammatically and only substitute its magnitude into our equations.
+</p>
+<p>
+For example, we know that weight (\(W = mg\)) acts downwards—yet we do not write it as \(\vec{W} = -mg\,\hat{j}\) in our FBD equations, even though that is completely correct in vector form.
+</p>
+<p>
+In the same way, when solving electrostatic problems with FBDs, we mark the direction visually and use only the magnitude of the force in our equations.
+</p>
 <p>
 For two point charges \(q_1\) and \(q_2\) separated by a distance \(r\) in a vacuum, the magnitude of the electrostatic force \(F\) is given by:
 </p>
-\[F = \frac{1}{4\pi\varepsilon_0} \frac{|q_1 q_2|}{r^2}\]
+\[
+F = k_e \frac{|q_1 q_2|}{r^2}
+\]
 <p>
-Here, \(\varepsilon_0\) is the permittivity of free space, representing how much the vacuum permits electric field lines to establish themselves. Its value is approximately \(8.85 \times 10^{-12} \text{ C}^2\text{N}^{-1}\text{m}^{-2}\). The constant factor \(\frac{1}{4\pi\varepsilon_0}\) is often denoted as \(k\), with a value of \(9 \times 10^9 \text{ N m}^2\text{C}^{-2}\).
+The proportionality constant \(k_e\) has a value of approximately \(9 \times 10^9 \text{ N m}^2\text{C}^{-2}\).
 </p>
 <div class="insightbox">
-When calculating force magnitude using this scalar form, we use the absolute values of the charges. The direction (attraction or repulsion) is determined conceptually by observing the signs of the charges.
+When calculating force magnitude using this scalar form, we take the absolute values of the charges.<br>
+The direction (attraction or repulsion) is determined conceptually by observing the signs of the charges and marked directly on the diagram.
+</div>
+<p>
+This is how Coulomb’s law was originally written before physicists understood field-based interactions.
+</p>
+<p>
+Once it became clear that the interaction between the two charges is mediated by a field, the proportionality constant was rewritten as:
+</p>
+\[
+F = \frac{1}{4\pi\varepsilon_0} \frac{|q_1 q_2|}{r^2} \quad \text{where } k_e = \frac{1}{4\pi\varepsilon_0}
+\]
+<p>
+Here, \(\varepsilon_0\) is the <strong>permittivity of free space</strong>—a universal constant of nature that sets the strength of the electrostatic interaction.
+</p>
+<p>
+Its value is approximately \(8.85 \times 10^{-12} \text{ C}^2\text{N}^{-1}\text{m}^{-2}\).
+</p>
+<div class="insightbox">
+The fundamental electrostatic force between two point charges is <strong>absolute</strong>—it does not depend on the medium between them.<br>
+So we stick strictly to \(\varepsilon_0\) in Coulomb’s law.<br>
+The term <strong>permittivity</strong> (and medium permittivity \(\varepsilon\)) is often introduced prematurely here, which creates confusion—because it does <em>not</em> measure how much electric field a medium allows through, and a conductor having “infinite permittivity” actually corresponds to zero net field inside it due to the opposing field of its own rearranged charges (superposition).
 </div>
 </section>
 <section>
-<h2>Coulomb's Law in Vector Form (3D Space)</h2>
+<h2>Coulomb's Law in Vector Form</h2>
 <p>
-In mechanics and real-world JEE problems, charges exist in three-dimensional space. To define the force rigorously and eliminate directional ambiguity, we must use vector notation. This automatically accounts for the direction without needing to rely on conceptual checks.
+If we want to express Coulomb’s law completely mathematically—without relying on any geometric diagrams—we need to use vector representation.
 </p>
 <p>
-Let charge \(q_1\) be at position vector \(\vec{r}_1\) and charge \(q_2\) be at position vector \(\vec{r}_2\) with respect to a common origin. 
+Vector representation is essential when geometry becomes difficult, such as finding angles in 3D space or integrating a variable force.
 </p>
 <p>
-The displacement vector pointing from \(q_1\) to \(q_2\) is:
+This is analogous to writing weight entirely mathematically as \(\vec{W} = -mg\,\hat{j}\).
 </p>
-\[\vec{r}_{21} = \vec{r}_2 - \vec{r}_1\]
 <p>
-The force exerted <strong>on</strong> charge \(q_2\) <strong>by</strong> charge \(q_1\), denoted as \(\vec{F}_{21}\), is:
+Vector notation defines the force rigorously and eliminates directional ambiguity: the entire directional information is encoded in the mathematics itself, so we do not need to rely on an FBD.
 </p>
-\[\vec{F}_{21} = \frac{1}{4\pi\varepsilon_0} \frac{q_1 q_2}{|\vec{r}_2 - \vec{r}_1|^3} (\vec{r}_2 - \vec{r}_1)\]
+<p>
+Let charge \(q_1\) be at position vector \(\vec{r}_1\) and charge \(q_2\) be at position vector \(\vec{r}_2\) with respect to a common origin.
+</p>
+<p>
+To express the electrostatic force on \(q_2\) due to \(q_1\), we must keep track of <em>which</em> charge the force is acting on.
+</p>
+<p>
+The relative position of \(q_2\) with respect to \(q_1\) is given by:
+</p>
+\[
+\vec{r}_{2/1} = \vec{r}_2 - \vec{r}_1
+\]
+<p>
+The force exerted <strong>on</strong> charge \(q_2\) <strong>by</strong> charge \(q_1\), denoted as \(\vec{F}_{2/1}\), is:
+</p>
+\[
+\vec{F}_{2/1} = k_e \frac{q_1 q_2}{|\vec{r}_{2/1}|^2} \hat{r}_{2/1} = \frac{1}{4\pi\varepsilon_0} \frac{q_1 q_2}{|\vec{r}_2 - \vec{r}_1|^3} (\vec{r}_2 - \vec{r}_1)
+\]
 <div class="insightbox">
-<strong>Critical Rule:</strong> In the vector formulation, you <strong>must</strong> substitute the charges \(q_1\) and \(q_2\) with their actual algebraic signs. The vector mathematics will automatically yield the correct direction. A positive product yields a repulsive vector pointing away from \(q_1\), while a negative product yields an attractive vector pointing toward \(q_1\).
+In the vector formulation, we are expressing everything through mathematics—so the math handles everything.<br>
+For that to work, we must also tell the math about the polarity of the charges.<br>
+We <strong>must</strong> substitute \(q_1\) and \(q_2\) with their actual algebraic signs.<br>
+The vector equation will then automatically produce the correct direction.<br>
+A positive product \(q_1 q_2\) yields a repulsive force pointing along \(\hat{r}_{2/1}\), while a negative product yields an attractive force pointing opposite to \(\hat{r}_{2/1}\).
 </div>
 </section>
 <section>
-<h2>The Principle of Superposition</h2>
+<h2>Superposition</h2>
 <p>
-Coulomb's Law rigorously defines the force between <em>two</em> charges. But how do we determine the net force on a charge when multiple source charges are present?
+Coulomb’s law defines the electrostatic force between <em>two</em> point charges.
 </p>
 <p>
-The Principle of Superposition states that the net electrostatic force on any given charge is the vector sum of the individual forces exerted on it by all other charges in the system. 
+But how do we determine the net force on a charge when multiple point charges are present?
 </p>
 <p>
-Crucially, the two-body force between any specific pair of charges is completely unaffected by the presence or absence of other charges in the vicinity. If we want the net force \(\vec{F}_{\text{net}}\) on charge \(q_0\) due to an assembly of charges \(q_1, q_2, \dots, q_n\):
+The <strong>Principle of Superposition</strong> states that the net electrostatic force on a point charge is the vector sum of the individual forces exerted on it by all other point charges in the system.
 </p>
-\[\vec{F}_{\text{net}} = \vec{F}_{01} + \vec{F}_{02} + \dots + \vec{F}_{0n}\]
-\[\vec{F}_{\text{net}} = \frac{1}{4\pi\varepsilon_0} \sum_{i=1}^{n} \frac{q_0 q_i}{|\vec{r}_0 - \vec{r}_i|^3} (\vec{r}_0 - \vec{r}_i)\]
+<p>
+This implies that the two-body force between any specific pair of charges is completely unaffected by the presence or absence of other charges in the vicinity.
+</p>
+<p>
+That is precisely why Coulomb’s law can be defined as a complete concept, independent of anything else.
+</p>
+<p>
+If we want the net force \(\vec{F}_{\text{net}}\) on a charge \(q_0\) due to an assembly of charges \(q_1, q_2, \dots, q_n\):
+</p>
+\[
+\vec{F}_{\text{net}} = \vec{F}_{0/1} + \vec{F}_{0/2} + \dots + \vec{F}_{0/n}
+\]
+\[
+\vec{F}_{\text{net on }q_0} = \frac{q_0}{4\pi\varepsilon_0} \sum_{i=1}^{n} \frac{q_i}{|\vec{r}_0 - \vec{r}_i|^3} (\vec{r}_0 - \vec{r}_i)
+\]
 </section>
 <section>
 <h2>Exceptions and Limitations</h2>
 <p>
-Coulomb's law is a fundamental pillar of electrostatics, but it is strictly valid only under specific boundary conditions. 
+Coulomb’s law is a fundamental pillar of electrostatics, but it is strictly valid only under specific boundary conditions.
 </p>
-<ul>
-<li><strong>Point Charges Only:</strong> The law assumes the charges have no spatial extent. For extended bodies (like charged rods or discs), Coulomb's law cannot be applied directly to the macroscopic body. We must slice the body into infinitesimal point charges (\(dq\)) and integrate using the superposition principle. <br><em>Exception:</em> Spherical charge distributions behave identically to point charges when observing the field from outside the sphere.
-</li>
-<li><strong>Static Charges:</strong> The charges must be at rest. If the source charges are moving, they generate magnetic fields in addition to electric fields, requiring the application of the Lorentz force law.
-</li>
-<li><strong>Nuclear Distances:</strong> At distances smaller than \(10^{-15} \text{ m}\), the strong nuclear force overwhelmingly dominates the electrostatic repulsion. This is why atomic nuclei hold together despite the immense repulsive Coulomb forces between tightly packed protons.
-</li>
+<ul class="model-box">
+<li><strong>Point Charges Only:</strong> The law assumes the charges have no spatial extent. For extended bodies (like charged rods or discs), Coulomb’s law cannot be applied directly to the macroscopic body. We must slice the body into infinitesimal point charges (\(dq\)) and integrate using the superposition principle.<br>
+<em>Exception:</em> Spherically symmetric charge distributions behave identically to point charges when observing from outside the sphere.</li>
+<li><strong>Static Charges:</strong> The charges must be at rest. If the source charges are moving, they generate magnetic fields in addition to electric fields, requiring the application of the Lorentz force law.</li>
+<li><strong>Nuclear Scales:</strong> Inside atomic nuclei, electrostatic repulsion between protons remains important. However, the attractive nuclear interaction between nucleons allows nuclei to remain bound despite this repulsion. Coulomb's law does not cease to apply merely because the charges are separated by nuclear distances.</li>
 </ul>
 </section>
 <section>
-<h2>Choosing the Correct Geometry in 3D Coulomb Problems</h2>
+<h2>Electromechanics</h2>
 <p>
-In three-dimensional Coulomb problems, the main difficulty is not physics — it is geometry selection. The correct strategy is to reduce the 3D problem to a 2D symmetry plane before resolving components.
+Problems involving Coulomb’s law are generally built around Newton’s Laws of Motion (NLM) and vector addition.
 </p>
 <p>
-For a square pyramid with apex O and square base ABCD (center O′), the correct plane to analyze the field at O is the diagonal symmetry plane AOC — not triangle AOB.
+This particular class of problems is called <strong>electromechanics</strong>.
 </p>
-<div class="insightbox">
-<strong>Geometry Selection Principle:</strong><br>
-Always choose a plane that:
-<ul>
-<li>Contains the point of evaluation (O)</li>
-<li>Contains the source charge</li>
-<li>Contains a symmetry axis (OO′)</li>
-</ul>
-This reduces a 3D vector problem to a 2D one.
-</div>
-<svg width="1000" height="420" viewBox="0 0 1000 420">
-
-  <!-- ================= LEFT: CORRECT PLANE AOC ================= -->
-
-  <!-- Base square -->
-  <polygon points="150,320 350,320 400,250 200,250"
-   fill="none" stroke="black" stroke-width="2"/>
-
-  <!-- Apex -->
-  <circle cx="275" cy="120" r="4" fill="black"/>
-  <text x="285" y="115">O</text>
-
-  <!-- Base vertices -->
-  <circle cx="150" cy="320" r="4" fill="black"/>
-  <text x="135" y="340">A</text>
-
-  <circle cx="350" cy="320" r="4" fill="black"/>
-  <text x="360" y="340">B</text>
-
-  <circle cx="400" cy="250" r="4" fill="black"/>
-  <text x="410" y="250">C</text>
-
-  <circle cx="200" cy="250" r="4" fill="black"/>
-  <text x="180" y="240">D</text>
-
-  <!-- Edges -->
-  <line x1="275" y1="120" x2="150" y2="320" stroke="black"/>
-  <line x1="275" y1="120" x2="350" y2="320" stroke="black"/>
-  <line x1="275" y1="120" x2="400" y2="250" stroke="black"/>
-  <line x1="275" y1="120" x2="200" y2="250" stroke="black"/>
-
-  <!-- Base center -->
-  <circle cx="275" cy="285" r="4" fill="black"/>
-  <text x="285" y="290">O′</text>
-
-  <!-- Axis -->
-  <line x1="275" y1="120" x2="275" y2="285"
-stroke="blue" stroke-dasharray="6"/>
-
-  <!-- Correct plane AOC -->
-  <polygon points="275,120 150,320 400,250"
-   fill="rgba(0,150,0,0.2)"
-   stroke="green"
-   stroke-width="3"/>
-
-  <text x="210" y="200" fill="green" font-weight="bold">
-Correct: Symmetry Plane AOC
-  </text>
-
-
-  <!-- ================= RIGHT: WRONG PLANE BOC ================= -->
-
-  <!-- Shift everything +500 in x direction -->
-
-  <!-- Base square -->
-  <polygon points="650,320 850,320 900,250 700,250"
-   fill="none" stroke="black" stroke-width="2"/>
-
-  <!-- Apex -->
-  <circle cx="775" cy="120" r="4" fill="black"/>
-  <text x="785" y="115">O</text>
-
-  <!-- Base vertices -->
-  <circle cx="650" cy="320" r="4" fill="black"/>
-  <text x="635" y="340">A</text>
-
-  <circle cx="850" cy="320" r="4" fill="black"/>
-  <text x="860" y="340">B</text>
-
-  <circle cx="900" cy="250" r="4" fill="black"/>
-  <text x="910" y="250">C</text>
-
-  <circle cx="700" cy="250" r="4" fill="black"/>
-  <text x="680" y="240">D</text>
-
-  <!-- Edges -->
-  <line x1="775" y1="120" x2="650" y2="320" stroke="black"/>
-  <line x1="775" y1="120" x2="850" y2="320" stroke="black"/>
-  <line x1="775" y1="120" x2="900" y2="250" stroke="black"/>
-  <line x1="775" y1="120" x2="700" y2="250" stroke="black"/>
-
-  <!-- Base center -->
-  <circle cx="775" cy="285" r="4" fill="black"/>
-  <text x="785" y="290">O′</text>
-
-  <!-- Axis -->
-  <line x1="775" y1="120" x2="775" y2="285"
-stroke="blue" stroke-dasharray="6"/>
-
-  <!-- Wrong plane BOC -->
-  <polygon points="775,120 850,320 900,250"
-   fill="rgba(200,0,0,0.25)"
-   stroke="red"
-   stroke-width="3"/>
-
-  <text x="690" y="200" fill="red" font-weight="bold">
-Wrong: Plane BOC (No Symmetry)
-  </text>
-
-</svg>
 <p>
-The plane AOC contains:
-<ul>
-<li>The apex O</li>
-<li>The diagonal AC</li>
-<li>The symmetry axis OO′</li>
-</ul>
-All electric field vectors due to charges at A and C lie in this plane.
-Their horizontal components cancel by symmetry, and vertical components add.
+To raise the difficulty, exams often introduce 3D problems in electromechanics.
 </p>
-</section>
-<section>
-<h2>The 2D to 3D Transition: Diagonal Planes</h2>
 <p>
-The primary difficulty in 3D vector problems is identifying the correct plane of symmetry. It is common to default to the outer boundary faces (like triangle BOC), but the correct symmetry lies internally. We can derive the 3D symmetry planes directly by translating the 2D base.
+In three-dimensional problems, the main challenge is not the physics part — but it is choosing the right geometry.
 </p>
-<h3>Step 1: The 2D Foundation</h3>
 <p>
-Consider four equal charges placed at the corners of a square ABCD. To find the electric field at the geometric center \( O' \), we use the diagonal lines AC and BD.
+The correct strategy is to reduce the 3D problem to a 2D symmetry plane before resolving any components.
 </p>
-<ul>
-<li>The electric field vectors due to charges at A and C lie entirely along the diagonal line AC. Their horizontal components cancel exactly.</li>
-<li>The field vectors due to charges at B and D lie entirely along the diagonal line BD and also cancel exactly.</li>
-</ul>
-<h3>Step 2: The Vertical Translation to 3D</h3>
 <p>
-Now, translate the center point \( O' \) upward along the perpendicular z-axis to form the apex \( O \) of a square pyramid. 
+This makes it a gradual problem-solving progression: first we practice 2D problems to understand symmetry, and then we learn how to apply that symmetry to 3D setups.
 </p>
-<ul>
-<li>The 2D diagonal <strong>line AC</strong> extends vertically to form the 3D <strong>plane AOC</strong>.</li>
-<li>The 2D diagonal <strong>line BD</strong> extends vertically to form the 3D <strong>plane BOD</strong>.</li>
-</ul>
-<h3>Step 3: The Symmetry Rule</h3>
 <p>
-Because the diagonal lines governed the symmetry in the 2D square, the diagonal planes govern the symmetry in the 3D pyramid. 
+Beyond pure geometry, there are also the well-known <strong>LMQ problems</strong> in electromechanics, where Coulomb’s law is combined with other forces such as weight, tension, and normal reaction — bringing all of mechanics into the picture.
 </p>
-<div class="insightbox">
-<strong>Why the Face Planes Fail:</strong> The triangular face BOC is constructed on the edge BC, not on a diagonal. It does not contain geometrically opposed charges (like A and C), so it lacks the necessary condition for horizontal component cancellation. The resultant field from charges B and C does not align with the central axis \( OO' \).
-</div>
 <p>
-By evaluating the field exclusively within the diagonal planes (AOC and BOD), the 3D vector addition is strictly reduced to two independent 2D problems.
+There is no fixed boundary to this section; virtually any concept from mechanics can be coupled with electrostatics here.
+</p>
+<p>
+In short, when we speak of <strong>Vector Coulomb</strong> problems, we are dealing purely with the interaction between charges, whereas <strong>LMQ</strong> means electrostatics combined with all of mechanics.
+</p>
+<p>
+One particularly interesting application of "Vector Coulomb problems" is <strong>null point analysis</strong>, where we identify locations at which the net electric field due to an arrangement of charges becomes zero.
+</p>
+<p>
+At such a location, a test charge experiences zero net electrostatic force. However, zero net force does not necessarily imply stable equilibrium. The stability of the equilibrium must be examined separately.
 </p>
 </section>
 <section>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X-Rays | Atoms</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./index.html" class="back-btn">
+<span>&larr;</span> Back to Atoms
+</a>
+</nav>
+<h1>X-Rays</h1>
+<p class="subtitle">
+Origin and applications of X-rays.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+X-rays played a very important role in the history of modern physics, particularly in uncovering the structure and nature of matter.
+</p>
+<p>
+In this topic, we cover three core ideas:
+</p>
+<ul class="model-box">
+<li>The <strong>Coolidge tube</strong> method for producing X-rays.</li>
+<li>The two distinct components of the X-ray spectrum: <strong>continuous</strong> and <strong>characteristic</strong> X-rays.</li>
+<li>How <strong>Moseley's law</strong> can be understood through the emission of characteristic X-rays and the Bohr model.</li>
+</ul>
+</section>
+<section>
+<h2>Introduction</h2>
+<p>
+The discovery of X-rays is an interesting story.
+</p>
+<p>
+X-rays were discovered by the German physicist <strong>W. C. Röntgen</strong> in 1895.
+</p>
+<p>
+He found that a photographic plate wrapped light-tight in black paper became exposed when placed near an operating cathode-ray tube.
+</p>
+<p>
+He concluded that some invisible radiation was coming from the cathode-ray tube and penetrating the black paper to affect the photographic plate.
+</p>
+<p>
+He named this radiation <strong>X-rays</strong> because its exact nature and properties were unknown at the time.
+</p>
+<div class="insightbox">
+In mathematics, we generally use the symbol \(x\) for an unknown quantity.<br>
+Solving the problem is about finding the value of \(x\).<br>
+Similarly, although X-rays started out as an unknown radiation, we now understand their nature and properties well — they are high-frequency electromagnetic radiation.
+</div>
+<h3>Soft and Hard X-rays</h3>
+<p>
+X-rays are broadly classified into two categories based on their photon energy (or equivalently, frequency and wavelength):
+</p>
+<ul class="model-box">
+<li><strong>Soft X-rays:</strong> Relatively lower frequency, longer wavelength and lower penetrating power. They are more readily absorbed by matter and are useful in specialized low-energy imaging and research.</li>
+<li><strong>Hard X-rays:</strong> Relatively higher frequency, shorter wavelength and greater penetrating power. They are used in medical radiography, industrial inspection and airport luggage scanning.</li>
+</ul>
+<p>
+The distinction between soft and hard X-rays is based on their relative energy; there is no single universal boundary separating the two categories.
+</p>
+<p>
+All X-rays are ionizing radiation. When absorbed by living tissue, they can ionize atoms and molecules, potentially damaging cellular structures and increasing the risk of cancer. The biological risk depends on the absorbed dose and exposure conditions.
+</p>
+<div class="insightbox">
+At airport security checkpoints, the dark flexible strips hanging over the X-ray tunnel are typically made of lead-impregnated rubber or similar shielding material.<br>
+They help absorb scattered X-rays and reduce radiation escaping from the tunnel.<br>
+By contrast, a <strong>light-tight</strong> setup (like the black paper Röntgen used) is meant only to block visible light.<br>
+Ordinary black paper does not provide meaningful X-ray shielding.
+</div>
+</section>
+<section>
+<h2>X-Ray Production (Coolidge Method)</h2>
+<p>
+When fast-moving electrons interact with a metal target of high atomic number, a fraction of their kinetic energy is converted into electromagnetic radiation called <strong>X-rays</strong>.
+</p>
+<p>
+William Coolidge developed the <strong>thermionic vacuum X-ray tube</strong> (Coolidge tube), in which electrons are produced by <strong>thermionic emission</strong> and accelerated by a high potential difference (in kilovolts) toward a metallic target \(T\) inside an evacuated glass chamber \(C\).
+</p>
+<ul class="model-box">
+<li><strong>Filament voltage:</strong> Electrically heats the filament \(F\), controlling its temperature and consequently the <strong>number of electrons emitted per second</strong> through thermionic emission. This controls the electron beam current and, in turn, the X-ray output.</li>
+<li><strong>Accelerating voltage (\(V_a\)):</strong> Maintains a high potential difference (in \(\text{kV}\)) between the cathode and the anode target \(T\). It controls the kinetic energy gained by the electrons while travelling towards the target.</li>
+<li><strong>Initial kinetic energy (\(KE_i\)):</strong> Electrons emerging from the heated filament possess some initial kinetic energy. However, this energy is negligible compared with the kinetic energy gained through a kilovolt accelerating potential, so we take \(KE_i \approx 0\) in the standard treatment.</li>
+<li><strong>Vacuum:</strong> The tube is maintained at a very low gas pressure so that electrons can travel from the cathode to the target without significant collisions with residual gas molecules.</li>
+<li><strong>Window exit (\(W\)):</strong> The emitted X-rays leave the tube through a thin window made of a material such as beryllium, which absorbs relatively little of the radiation.</li>
+<li><strong>Water cooling:</strong> Only a small fraction of the incident electron beam's kinetic energy is converted into X-rays. In typical diagnostic operation, this is of the order of \(1\%\) or less, with most of the energy becoming heat in the target. Water cooling carries this heat away from the anode block.</li>
+</ul>
+<h3>Energy of Electrons Reaching the Target</h3>
+<p>
+We have two independent controls: the <strong>filament voltage</strong> \(V_f\) and the <strong>accelerating voltage</strong> \(V_a\).
+</p>
+<p>
+The filament voltage \(V_f\) controls the number of electrons emitted per second through thermionic emission, while \(V_a\) controls the kinetic energy with which those electrons strike the target.
+</p>
+<div class="insightbox">
+In thermionic emission, heating supplies thermal energy to electrons inside the metal. Some electrons acquire sufficient energy to overcome the work-function barrier and escape from the surface.<br>
+The process is somewhat analogous to <strong>boiling</strong> a liquid: increasing the temperature increases the rate at which particles escape from the surface.<br>
+Once emitted, electrons can accumulate near the filament, forming a negative <strong>space charge</strong>.<br>
+This cloud produces an electric field that opposes further emission and can limit the electron current. The accelerating electric field draws these electrons towards the anode.<br>
+In photoelectric emission, a photon is absorbed as a whole by an electron. The electron receives the photon's energy in that interaction.<br>
+In thermionic emission, however, electrons acquire energy through thermal interactions inside the metal before escaping.<br>
+Their initial kinetic energies have a distribution, but are negligible compared with the kilovolt energy subsequently gained inside the tube.<br>
+Note that these are not electrons bound to individual atoms, but <strong>free (conduction) electrons</strong> inside the metal body.
+</div>
+<p>
+By the work-energy theorem, since the electrons leave the filament with negligible initial kinetic energy and are accelerated through a potential difference \(V_a\):
+</p>
+<div class="math-block">
+\[
+e\Delta V_a = KE_f - KE_i
+\]
+\[
+\boxed{KE_f \approx eV_a}
+\]
+</div>
+<p>
+Thus, an electron accelerated through a potential difference of \(100\text{ kV}\) reaches the target with approximately \(100\text{ keV}\) of kinetic energy.
+</p>
+<h3>Properties of the Target Metal</h3>
+<ul class="model-box">
+<li><strong>High melting point:</strong> To withstand the intense heat generated by continuous electron bombardment without melting. Tungsten is commonly used because of its very high melting point.</li>
+<li><strong>High thermal conductivity:</strong> To transfer the heat generated at the target towards the cooling system efficiently.</li>
+<li><strong>High atomic number (\(Z\)):</strong> A high-\(Z\) target improves the efficiency of Bremsstrahlung production and produces characteristic X-ray energies suitable for the intended application.</li>
+</ul>
+<div class="insightbox">
+X-ray production can be understood as an energy-conversion process complementary to the photoelectric effect:<br>
+<strong>Photoelectric effect:</strong> Photon energy is transferred to an electron, which may escape from a material.<br>
+<strong>X-ray production:</strong> Kinetic energy of accelerated electrons is converted into electromagnetic radiation through their interactions with the target.<br>
+These are useful contrasting energy-conversion processes, although their microscopic mechanisms are not exact reverses of each other.
+</div>
+</section>
+<section>
+<h2>X-Ray Spectrum</h2>
+<p>
+Now we study the spectrum of X-rays produced using the Coolidge tube.
+</p>
+<p>
+If the X-rays coming from a Coolidge tube are examined for the wavelengths present, and the intensity of each wavelength component is measured, we obtain a characteristic plot of intensity versus wavelength.
+</p>
+<p>
+From this plot, we observe that there is a minimum wavelength \(\lambda_{\min}\) below which no X-rays are emitted. This is called the <strong>cutoff wavelength</strong> or the <strong>minimum wavelength</strong>.
+</p>
+<p>
+The emitted X-rays can be clearly divided into two categories:
+</p>
+<ul class="model-box">
+<li><strong>Characteristic X-rays:</strong> At certain sharply defined wavelengths (marked as \(K_\alpha\), \(K_\beta\), etc.), the intensity shows tall, narrow peaks. These wavelengths depend on the target material.</li>
+<li><strong>Continuous X-rays:</strong> The spectrum contains a broad, smoothly varying distribution of wavelengths beginning at \(\lambda_{\min}\) and extending towards longer wavelengths. This component is called the continuous spectrum.</li>
+</ul>
+<p>
+The characteristic peaks appear superimposed on the continuous background whenever the accelerating electrons have sufficient energy to produce the corresponding inner-shell vacancies.
+</p>
+<p>
+Let us examine the origin of these two types of X-rays.
+</p>
+</section>
+<section>
+<h2>Origin of Continuous X-Rays (Bremsstrahlung)</h2>
+<p>
+As the electrons accelerate from the filament to the target through the potential difference \(V_a\), they strike the target with approximately the kinetic energy:
+</p>
+<div class="math-block">
+\[
+K=eV_a
+\]
+</div>
+<p>
+Once an electron enters the target material, it interacts with the electric fields of the target nuclei as well as the electrons of the atoms.
+</p>
+<p>
+These interactions lead to two important types of energy transfer:
+</p>
+<ul class="model-box">
+<li><strong>Bremsstrahlung (Continuous X-rays):</strong> When an incoming electron passes near a positively charged nucleus, the nuclear electric field deflects and accelerates the electron. During this change in motion, the electron emits electromagnetic radiation. The emitted photon carries away some of the electron's kinetic energy.</li>
+<li><strong>Atomic excitation and ionization (Heat production):</strong> The incoming electron can also transfer energy to atomic electrons through collisions, exciting or ionizing the target atoms. This energy is subsequently redistributed through further interactions and ultimately appears predominantly as heat in the target.</li>
+</ul>
+<p>
+The important point is that Bremsstrahlung does not require an ordinary mechanical collision with a target nucleus. It is produced by the acceleration or deceleration of the incoming electron in the Coulomb field of the nucleus.
+</p>
+<p>
+The amount of energy transferred to a Bremsstrahlung photon depends on the nature of the interaction. An electron passing relatively far from a nucleus may undergo a small deflection and emit a low-energy photon. A stronger interaction can produce a greater deflection and a higher-energy photon.
+</p>
+<p>
+In a particular Bremsstrahlung event, the electron may lose a small fraction or a very large fraction of its kinetic energy. The remaining energy stays with the scattered electron, which can undergo further interactions inside the target.
+</p>
+<p>
+Consequently, the emitted photon energy can take a continuous range of values. Neglecting the small recoil energy of the target nucleus, the maximum possible energy of a single photon is equal to the entire kinetic energy of the incoming electron.
+</p>
+<div class="math-block">
+\[
+0 \lt E_{\text{photon}} \leq eV_a
+\]
+</div>
+<h3>Origin of the Cutoff Wavelength (\(\lambda_{\min}\))</h3>
+<div class="insightbox">
+The maximum possible photon energy is:
+\[
+E_{\max}=eV_a
+\]
+This occurs when an incoming electron transfers practically all its kinetic energy into a single photon in one Bremsstrahlung interaction.
+Since:
+\[
+E_{\text{photon}}=\frac{hc}{\lambda}
+\]
+The maximum photon energy corresponds directly to the minimum (cutoff) wavelength:
+\[
+\frac{hc}{\lambda_{\min}}=eV_a
+\]
+Therefore:
+\[
+\boxed{\lambda_{\min}=\frac{hc}{eV_a}}
+\]
+</div>
+<p>
+Notice that \(\lambda_{\min}\) depends <strong>only</strong> on the accelerating voltage \(V_a\), within the standard approximation that the initial electron kinetic energy and target recoil are negligible.
+</p>
+<p>
+It does not depend on the target material. The target material affects the intensity and detailed shape of the spectrum, but not the maximum photon energy available from an electron accelerated through the same potential difference.
+</p>
+<div class="insightbox">
+<strong>Remember:</strong><br><br>
+The cutoff wavelength is determined by the maximum kinetic energy of the incoming electrons.<br><br>
+It is not necessary for every electron to produce a photon of this maximum energy. Most Bremsstrahlung photons carry away only a fraction of the electron's available kinetic energy.
+</div>
+</section>
+<section>
+<h2>Origin of Characteristic X-Rays</h2>
+<p>
+Apart from producing continuous radiation, the incoming electrons can also interact directly with the bound electrons of the target atoms.
+</p>
+<p>
+If an incoming electron has sufficient kinetic energy, it can knock out an electron from one of the inner electronic shells of a target atom, such as the \(K\)-shell or \(L\)-shell.
+</p>
+<p>
+This leaves a vacancy in the inner shell and makes the atom energetically unstable.
+</p>
+<p>
+An electron from a higher-energy outer shell can then transition into this vacancy. During this transition, the atom releases the difference in energy between the two electronic states in the form of a photon.
+</p>
+<div class="math-block">
+\[
+\boxed{E_{\text{photon}}=E_i-E_f}
+\]
+</div>
+<p>
+Since the energy difference between the shells is specific to the target element, the emitted photon also has a specific energy and wavelength. Such radiation is called <strong>characteristic X-rays</strong>.
+</p>
+<ul class="model-box">
+<li><strong>\(K_\alpha\) radiation:</strong> Produced when an electron from the \(L\)-shell transitions into a vacancy in the \(K\)-shell.</li>
+<li><strong>\(K_\beta\) radiation:</strong> Produced when an electron from the \(M\)-shell transitions into a vacancy in the \(K\)-shell.</li>
+</ul>
+<p>
+For example, the energy of a \(K_\alpha\) photon is the difference between the energy of the \(L\)-shell electron and that of the \(K\)-shell state.
+</p>
+<div class="math-block">
+\[
+E_{K_\alpha}=E_L-E_K
+\]
+</div>
+<p>
+Different target elements have different electronic energy structures. Consequently, they produce characteristic X-rays with different energies and wavelengths.
+</p>
+<p>
+Not every inner-shell vacancy necessarily produces an X-ray photon. The vacancy can also be filled through a non-radiative process in which the transition energy is transferred to another electron, which is then ejected. This is called <strong>Auger emission</strong>.
+</p>
+<div class="insightbox">
+The inner-shell and outer-shell electronic states have definite energy differences.<br>
+Therefore, transitions between these states produce photons with specific energies rather than an arbitrary range of energies.<br>
+This is the same general principle of discrete energy transitions that we encountered in atomic emission spectra. The difference is that characteristic X-rays involve transitions between inner electronic shells and therefore have much higher photon energies.
+</div>
+<p>
+The accelerating voltage must be sufficiently high to eject an electron from the relevant inner shell. For example, K-series characteristic radiation can be produced only when the incoming electrons have enough energy to create a \(K\)-shell vacancy.
+</p>
+<p>
+Thus, the X-ray spectrum contains two fundamentally different contributions:
+</p>
+<ul class="model-box">
+<li><strong>Continuous X-rays:</strong> Produced through the deceleration and deflection of incoming electrons in the electric fields of target nuclei. Their photon energies form a continuous distribution.</li>
+<li><strong>Characteristic X-rays:</strong> Produced through transitions between electronic shells of target atoms. Their photon energies are discrete and characteristic of the target material.</li>
+</ul>
+</section>
+
+<section>
+<h2>Effect of Different Parameters on X-Ray Production</h2>
+<p>
+Let us examine how changing different parameters of the Coolidge tube affects the cutoff wavelength and the intensity of emitted X-rays.
+</p>
+<div class="examplebox">
+<h3>Example:</h3>
+<p>
+Find the effect on the <strong>cutoff wavelength</strong> (\(\lambda_c\) or \(\lambda_{\min}\)) and the <strong>intensity</strong> (\(I_X\)) of the emitted X-rays on increasing each of the following parameters:
+</p>
+<p>
+(i) Accelerating voltage (\(V_a\))<br>
+(ii) Filament voltage (\(V_f\))<br>
+(iii) Effective emitting area of the cathode (\(A\))<br>
+(iv) Gaseous pressure inside the tube
+</p>
+<h3>Solution:</h3>
+<p>
+Recall the relation governing the cutoff wavelength:
+</p>
+<div class="math-block">
+\[
+\lambda_c=\frac{hc}{eV_a}
+\]
+</div>
+<p>
+The total X-ray output depends on the number of electrons striking the target and the fraction of their kinetic energy converted into X-rays.
+</p>
+<p>
+For a fixed target material and operating conditions, a useful approximate relationship is:
+</p>
+<div class="math-block">
+\[
+I_X\propto ZI_tV_a^2
+\]
+</div>
+<p>
+Here, \(I_t\) is the electron beam (tube) current, not the filament heating current.
+</p>
+<ul>
+<li><strong>(i) Increasing accelerating voltage (\(V_a\uparrow\)):</strong><br>
+\(\lambda_c\) <strong>decreases</strong>, since \(\lambda_c\propto 1/V_a\).<br>
+The maximum photon energy increases. The X-ray output intensity also <strong>increases</strong>, because electrons strike the target with greater kinetic energy and the efficiency of X-ray production increases.</li>
+<li><strong>(ii) Increasing filament voltage (\(V_f\uparrow\)):</strong><br>
+\(\lambda_c\) shows <strong>no change</strong>, since it depends only on \(V_a\).<br>
+\(I_X\) <strong>increases</strong>, because a hotter filament emits more electrons per second through thermionic emission. Consequently, the tube current increases and more X-rays are produced.</li>
+<li><strong>(iii) Increasing effective emitting area of the cathode (\(A\uparrow\)):</strong><br>
+\(\lambda_c\) shows <strong>no change</strong>, since it depends only on \(V_a\).<br>
+\(I_X\) generally <strong>increases</strong>, because a larger heated emitting surface can release more electrons per second at the same temperature, provided the accelerating field and tube circuit can collect the additional electrons.</li>
+<li><strong>(iv) Increasing gaseous pressure inside the tube:</strong><br>
+\(\lambda_c\) remains <strong>unchanged in the ideal limit</strong>, because the maximum kinetic energy available to an electron that traverses the full accelerating potential without energy loss is still \(eV_a\).<br>
+\(I_X\) generally <strong>decreases</strong>, because residual gas molecules produce additional collisions, scattering electrons and reducing the number that reach the target with their full kinetic energy. At sufficiently high pressure, normal Coolidge tube operation is disrupted.</li>
+</ul>
+<div class="insightbox">
+The accelerating voltage controls the energy available to each electron.<br>
+The filament voltage and effective emitting area primarily control how many electrons are supplied per second.<br>
+The vacuum ensures that these electrons can reach the target without significant energy losses before impact.
+</div>
+</div>
+</section>
+<section>
+<h2>Sub-Topics</h2>
+<div class="chapter-list">
+<a href="./08a-xrays-supp.html">1. Supplementary Topics</a>
+</div>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>
